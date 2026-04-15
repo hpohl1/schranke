@@ -1,0 +1,64 @@
+== Kostenvergleich -- Die entscheidende Frage
+
+=== Szenario: Zutrittskontrolle STATT Sanierung
+
+[cols="2,1,1", options="header"]
+|===
+|
+| Ohne Zutrittskontrolle
+| Mit Zutrittskontrolle
+
+| Situation
+| Mülltransporter fahren weiter drauf
+| Nur Vereinsmitglieder haben Zugang
+
+| Nächste Sanierung
+| In wenigen Jahren wieder nötig
+| Parkplatz hält deutlich länger
+
+| Einmalkosten Sanierung (Asphalt)
+| 80.000 - 95.000 EUR
+| 80.000 - 95.000 EUR
+
+| Zutrittskontrolle (4 Schranken)
+| 0 EUR
+| 20.000 - 44.000 EUR
+
+| Nächste Sanierung (geschätzt in 10 Jahren)
+| 80.000 - 95.000 EUR
+| Entfällt / stark reduziert
+
+| *Gesamtkosten über 20 Jahre*
+| *ca. 160.000 - 190.000 EUR*
+| *ca. 100.000 - 140.000 EUR*
+|===
+
+[NOTE]
+====
+*Ergebnis:* Die Zutrittskontrolle amortisiert sich, wenn sie eine weitere Sanierung verhindert oder deutlich verzögert. Geschätzte Ersparnis über 20 Jahre: *50.000 - 60.000 EUR*.
+====
+
+=== Umlage-Rechnung (Beispiele)
+
+[cols="2,1,1", options="header"]
+|===
+| Szenario
+| Gesamtkosten
+| Pro Mitglied (150)
+
+| Nur Sanierung (Asphalt)
+| 85.000 EUR
+| 567 EUR
+
+| Nur Zutrittskontrolle (4 Schranken, Mittelwert)
+| 32.000 EUR
+| 213 EUR
+
+| Sanierung + Zutrittskontrolle
+| 117.000 EUR
+| 780 EUR
+
+| Budget-Variante (Schotter + 1 Schranke RFID)
+| 55.000 EUR
+| 367 EUR
+|===

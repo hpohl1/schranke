@@ -1,0 +1,21 @@
+== DSGVO-Anforderungen
+
+=== Was ist zu beachten
+
+[arabic]
+. *Rechtsgrundlage:* Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am Schutz des Parkplatzes)
+. *Einwilligung:* Bei Transponder-Ausgabe Einwilligung der Mitglieder einholen
+. *Datensparsamkeit:* Transponder enthalten nur eine ID-Nummer, keine personenbezogenen Daten
+. *Zuordnungsliste* (Transponder-ID zu Person) separat und sicher verwahren
+. *Zugangsprotokolle:* Maximal 7-14 Tage speichern, dann automatisch löschen
+. *Keine Kameraüberwachung* -- unverhältnismäßig für Kleingartenverein
+. *Keine Kennzeichenerkennung* (ANPR) -- datenschutzrechtlich problematisch
+. *Standalone-System empfohlen* -- keine Cloud, Daten bleiben lokal
+
+=== Was der Verein erstellen muss
+
+* Verzeichnis der Verarbeitungstätigkeiten (Art. 30 DSGVO)
+* Datenschutzhinweis für Mitglieder bei Transponder-Ausgabe
+* Löschkonzept für Protokolldaten
+
+WARNING: Auf keinen Fall eine Kamera oder Kennzeichenerkennung installieren -- das ist für einen Kleingartenverein datenschutzrechtlich kaum vertretbar und birgt erhebliches Abmahnrisiko.

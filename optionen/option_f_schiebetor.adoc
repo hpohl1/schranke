@@ -1,0 +1,50 @@
+=== Option F: Schiebetor / Flügeltor (elektrisch)
+
+Elektrisch angetriebenes Tor, das die Zufahrt komplett verschließt. Schiebetore fahren seitlich auf einer Schiene, Flügeltore schwenken nach innen oder außen auf.
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Tor (Stahl/Aluminium, 3-6 m breit)
+| 1.500 - 5.000 EUR
+
+| Elektrischer Torantrieb
+| 500 - 2.000 EUR
+
+| Steuerung + Funkempfänger oder RFID-Leser
+| 300 - 1.200 EUR
+
+| Fundament, Schiene (bei Schiebetor), Pfosten
+| 500 - 1.500 EUR
+
+| Stromanschluss
+| 800 - 2.000 EUR
+
+| Montage
+| 500 - 1.500 EUR
+
+| *Gesamt pro Tor*
+| *ca. 4.100 - 13.200 EUR*
+|===
+
+Hersteller::
+Hörmann, CAME, FAAC, Nice, BFT
+
+Vorteile::
+* Höchste Sicherheit -- kein Unterfahren oder Umfahren möglich
+* Sehr robust und langlebig
+* Guter Vandalismus-Schutz
+* Optisch ansprechend gestaltbar
+* Kombinierbar mit RFID-Transpondern
+
+Nachteile::
+* Benötigt seitlichen Platz (Schiebetor: Torbreite als Freiraum seitlich, Flügeltor: Schwenkradius)
+* Langsamer als Schranke (Öffnungszeit 10-20 Sekunden vs. 3-5 Sekunden bei Schranke)
+* Höhere Anschaffungskosten als Schranke
+* Schiene beim Schiebetor muss frei von Laub/Schnee/Eis gehalten werden
+* Bei Flügeltor: Windlast beachten
+
+Bewertung::
+*Sinnvoll, wenn maximale Sicherheit gewünscht ist.* Deutlich teurer und langsamer als eine Schranke, dafür aber nicht überwindbar. Für den Kleingartenverein in den meisten Fällen überdimensioniert -- eine Schranke reicht als Abschreckung und Zugangskontrolle aus. Kann aber sinnvoll sein, wenn es wiederholt zu mutwilligem Überfahren der Schranke kommt.

@@ -1,0 +1,105 @@
+== Parkplatzsanierung -- Kostenschätzung
+
+=== Flächenberechnung
+
+[cols="2,1", options="header"]
+|===
+| Komponente
+| Fläche
+
+| 30 Stellplätze (je 2,5 x 5,0 m)
+| 375 m^2^
+
+| Fahrwege/Fahrgassen (6 m breit)
+| 250 - 350 m^2^
+
+| Randbereiche, Zufahrt
+| 75 - 125 m^2^
+
+| *Gesamtfläche*
+| *ca. 700 - 850 m^2^ (Mittelwert: 800 m^2^)*
+|===
+
+=== Variante A: Asphaltierung (günstigere Option)
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Rückbau + Entsorgung alter Belag
+| 9.650 - 17.750 EUR
+
+| Erdarbeiten/Aushub
+| 6.400 - 12.000 EUR
+
+| Schottertragschicht (20-30 cm)
+| 20.000 - 32.000 EUR
+
+| Asphaltdeckschicht
+| 22.400 - 32.000 EUR
+
+| Verdichtung und Profilierung
+| 4.000 - 8.000 EUR
+
+| Randeinfassung (ca. 120 lfm)
+| 3.000 - 4.200 EUR
+
+| Entwässerung (2 Gullys komplett)
+| 2.550 - 5.800 EUR
+
+| Baustelleneinrichtung, Planung
+| 2.000 - 5.000 EUR
+
+| *Gesamt Asphalt*
+| *ca. 70.000 - 117.000 EUR*
+
+| *Realistischer Mittelwert*
+| *ca. 80.000 - 95.000 EUR*
+|===
+
+=== Variante B: Betonsteinpflaster (langlebiger)
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Rückbau + Entsorgung
+| 9.650 - 17.750 EUR
+
+| Erdarbeiten + Schottertragschicht
+| 30.400 - 52.000 EUR
+
+| Pflasterbett + Betonsteinpflaster
+| 12.000 - 24.000 EUR
+
+| Verlegearbeiten
+| 40.000 - 64.000 EUR
+
+| Randeinfassung
+| 3.000 - 4.200 EUR
+
+| Entwässerung (2 Gullys)
+| 2.550 - 5.800 EUR
+
+| Baustelleneinrichtung, Planung
+| 2.000 - 5.000 EUR
+
+| *Gesamt Pflaster*
+| *ca. 100.000 - 173.000 EUR*
+
+| *Realistischer Mittelwert*
+| *ca. 120.000 - 140.000 EUR*
+|===
+
+=== Variante C: Schotterdecke (Budget-Option)
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Komplett inkl. Rückbau (ca. 30-50 EUR/m^2^)
+| *ca. 35.000 - 55.000 EUR*
+|===

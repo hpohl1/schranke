@@ -1,0 +1,75 @@
+= Gartenfreunde am Schlagboom e.V. -- Parkplatz: Zutrittskontrolle vs. Sanierung
+Arbeitsgruppe Schranken aufstellen
+:revnumber: 1.0
+:revdate: 15.04.2026
+:revremark: Entscheidungsvorlage für die Mitgliederversammlung
+:doctype: article
+:title-page:
+:title-logo-image: image:images/gartenfreunde.jpg[pdfwidth=35%,align=center]
+:toc: left
+:toclevels: 3
+:toc-title: Inhaltsverzeichnis
+:sectnums:
+:icons: font
+:source-highlighter: rouge
+:lang: de
+:imagesdir: .
+
+[.lead]
+Entscheidungsvorlage für die Mitgliederversammlung: Zutrittskontrolle zum Vereinsparkplatz und Kostenschätzung Parkplatzsanierung.
+
+== Ausgangslage
+
+* Parkplatz für ca. 30 Fahrzeuge
+* 150 Vereinsmitglieder benötigen Zugang
+* Untergrund durch städtische Mülltransporter beschädigt (gerissen, Siele defekt)
+* 2 Gullydeckel/Siele müssen erneuert werden
+* Zutrittskontrolle muss DSGVO-konform sein
+* Bedarf: 1 Schranke initial, später 3-4 Schranken
+
+<<<
+
+== Zutrittskontrollsysteme -- Optionen und Kosten
+
+include::optionen/option_a_manuelle_schranke.adoc[leveloffset=+1]
+
+include::optionen/option_b_elektrische_schranke_funk.adoc[leveloffset=+1]
+
+include::optionen/option_c_rfid_schranke.adoc[leveloffset=+1]
+
+include::optionen/option_d_versenkbare_poller.adoc[leveloffset=+1]
+
+include::optionen/option_e_absperrkette.adoc[leveloffset=+1]
+
+include::optionen/option_f_schiebetor.adoc[leveloffset=+1]
+
+include::optionen/option_g_absperrpfosten.adoc[leveloffset=+1]
+
+<<<
+
+include::abschnitte/sanierung.adoc[]
+
+<<<
+
+include::abschnitte/kostenvergleich.adoc[]
+
+<<<
+
+include::abschnitte/dsgvo.adoc[]
+
+<<<
+
+include::abschnitte/foerderung.adoc[]
+
+<<<
+
+include::abschnitte/naechste_schritte.adoc[]
+
+<<<
+
+[.small]
+--
+_Alle Preise sind Schätzungen basierend auf Marktrecherche (Stand April 2026). Für verbindliche Preise müssen Angebote bei regionalen Fachbetrieben eingeholt werden._
+
+_Erstellt für die Arbeitsgruppe "Schranken aufstellen" des Kleingartenverein._
+--

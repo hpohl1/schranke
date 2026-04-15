@@ -1,0 +1,126 @@
+== Fördermöglichkeiten
+
+=== Fördermöglichkeiten in Hamburg
+
+==== Landesbund der Gartenfreunde in Hamburg e.V. (LGH)
+
+Der LGH ist der zentrale Ansprechpartner. Er ist Zwischenpächter zwischen der Stadt Hamburg und den 311 Kleingartenvereinen und verwaltet mehrere Förderfonds.
+
+[cols="1,3", options="header"]
+|===
+| Kontakt
+| Details
+
+| Adresse
+| Fuhlsbüttler Str. 790, 22337 Hamburg
+
+| Telefon
+| 040 / 500 56 40
+
+| E-Mail
+| info@gartenfreunde-hh.de
+
+| Website
+| www.gartenfreunde-hh.de
+
+| Vorsitzender
+| Dirk Sielmann
+|===
+
+*Relevanter Fonds:* Der LGH verwaltet einen **Kleingarten-Investitionsfonds**, der von der Freien und Hansestadt Hamburg mit 400.000 EUR ausgestattet wurde. Dieser Fonds fördert zweckgebunden:
+
+* Bau von Abfallentsorgungsstationen
+* Bau/Sanierung von Gemeinschaftshäusern
+* *Bestandsverbesserung und Baumaßnahmen an Gemeinschaftsflächen*
+
+NOTE: Die Parkplatzsanierung fällt unter "Baumaßnahmen an Gemeinschaftsflächen" und könnte somit förderfähig sein. Bisher wurden 32 Anträge gestellt, davon 20 genehmigt. Verfügbarkeit der Mittel direkt beim LGH erfragen.
+
+Weitere Fonds des LGH::
+* Fonds zur Wasserversorgung (zinslose Darlehen)
+* Fonds zum Laubenkauf
+* Fonds zum Gartenkauf bei Parzellenwechsel
+* Laubenfonds (für räumungsbetroffene Pächter)
+
+==== Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (BUKEA)
+
+Auf Landesebene zuständig ist das *Amt für Naturschutz, Grünplanung und Bodenschutz*.
+
+[cols="1,3"]
+|===
+| Ansprechpartnerin
+| Andrea Müller
+
+| Telefon
+| +49 40 42840-3953
+
+| E-Mail
+| andrea.mueller@bukea.hamburg.de
+
+| Adresse
+| Neuenfelder Straße 19, 21109 Hamburg
+|===
+
+==== Bezirkliche Fördermittel
+
+Jede Bezirksversammlung in Hamburg verfügt über eigene Fördertöpfe:
+
+*Bezirkliche Sondermittel*::
+* Für förderungswürdige Projekte im Bezirk
+* Vereine können Anträge stellen
+* Förderbar sind u.a. Beschaffungen und Baumaßnahmen
+* Antragsfrist: mindestens *3 Monate vor Projektbeginn*, idealerweise bis *31. August* für das Folgejahr
+* Antrag beim Sozialraummanagement des zuständigen Bezirksamts
+
+*Förderfonds "Vertrag für Hamburg"*::
+Zur Steigerung von Attraktivität und Lebensqualität im Bezirk
+
+*Quartiersfonds*::
+Für Stadtteilarbeit und Stärkung der sozialen Infrastruktur
+
+*Förderung Freiwilliges Engagement*::
+* Bis zu 5.000 EUR über die Bezirksämter
+* Gilt bis 31.12.2026
+* Antragstellung beim Sozialraummanagement
+
+==== Stiftungen in Hamburg
+
+*Haspa Hamburg Stiftung*::
+* Dachorganisation für über 350 Stiftungen
+* Regionale Stiftungen fördern stadtteilbezogene Projekte
+* Prüfen, ob es eine regionale Stiftung für euren Stadtteil gibt
+* Website: www.haspa-hamburg-stiftung.de
+
+*Norddeutsche Stiftung für Umwelt und Entwicklung (NUE)*::
+* Fördert Natur-/Umweltschutz und Umweltbildung in Hamburg
+* Relevant, falls ökologische Parkplatzgestaltung geplant wird (z.B. Versickerungsflächen, Begrünung)
+* Kontakt Hamburg: Dr. Florian Weisser, Tel. 04933 99 11 18
+
+*BürgerStiftung Hamburg*::
+* Fördert eher Demokratie, Kinder/Jugend, Integration
+* Für reine Infrastrukturprojekte thematisch weniger passend
+
+==== KfW-Kredit "Sozial Investieren"
+
+* Zinsgünstige *Kredite* (keine Zuschüsse) für gemeinnützige Organisationen
+* Bis zu 10 Mio. EUR pro Vorhaben
+* Kombinierbar mit anderen öffentlichen Fördermitteln
+* Kann interessant sein, falls die Zuschüsse nicht ausreichen
+
+=== Rechtliche Grundlage: Bundeskleingartengesetz (BKleingG)
+
+Gemäß *§ 5 Abs. 4 BKleingG* kann der Verpächter (LGH / Stadt Hamburg) Aufwendungen für Gemeinschaftseinrichtungen -- einschließlich *Wege und Parkplätze* -- tätigen und auf die Pächter umlegen.
+
+IMPORTANT: Die Stadt Hamburg ist Grundeigentümerin der meisten Kleingartenanlagen. Es lohnt sich, beim Bezirksamt (Abteilung Stadtgrün) vorzusprechen und zu fragen, ob sich die Stadt als Eigentümerin an den Kosten beteiligt -- insbesondere wenn die Beschädigung durch *städtische* Müllfahrzeuge verursacht wurde.
+
+=== Empfohlene Vorgehensweise für Förderanträge
+
+[arabic]
+. *Sofort:* Kontakt zum LGH aufnehmen (040/500 56 40) und nach dem Investitionsfonds fragen
+. *Parallel:* Beim Bezirksamt (Abteilung Stadtgrün) vorsprechen -- Parkplatzsituation schildern und fragen, ob die Stadt sich beteiligt
+. *Bezirkliche Sondermittel* beim Sozialraummanagement des Bezirksamts beantragen (3 Monate vor Baubeginn)
+. *Haspa Hamburg Stiftung* prüfen: Gibt es eine regionale Stiftung für euren Stadtteil?
+. *KfW-Kredit* als Finanzierungsoption prüfen, falls Zuschüsse nicht ausreichen
+
+WARNING: Förderanträge müssen *vor* Baubeginn gestellt werden! Zuerst alle Fördermöglichkeiten klären, dann erst Aufträge vergeben.
+
+NOTE: Die Zutrittskontrolle/Schranken (20.000-44.000 EUR) dürfte schwieriger förderbar sein, da dies eher als vereinsinterne Maßnahme gilt. Hier sind Mitgliederumlagen oder KfW-Kredit realistischer. Ein starkes Argument ist jedoch, dass die Schranken eine erneute Sanierung *verhindern* und damit langfristig Kosten sparen.

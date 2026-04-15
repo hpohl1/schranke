@@ -1,0 +1,29 @@
+== Empfohlenes Vorgehen -- Nächste Schritte
+
+=== Phase 1: Informationssammlung (jetzt)
+
+* [ ] Genaue Vermessung des Parkplatzes (m^2^)
+* [ ] Klären: Wie viele Zufahrten müssen gesichert werden? (3 oder 4?)
+* [ ] Prüfen: Gibt es Stromanschlüsse am Parkplatz?
+* [ ] Grundstückseigentümer klären (Kommune?)
+* [ ] Fördermöglichkeiten beim Landesverband anfragen
+
+=== Phase 2: Angebote einholen
+
+* [ ] 3 Angebote für Parkplatzsanierung (Tiefbau-Firmen)
+* [ ] 3 Angebote für Zutrittskontrolle (Suchbegriffe: "Schrankentechnik", "Zutrittskontrolle Parkplatz" + eure Region)
+* [ ] Ggf. kombiniertes Angebot (Sanierung + Schranken gleichzeitig)
+
+=== Phase 3: Entscheidung im Verein
+
+* [ ] Kostenvergleich in der Mitgliederversammlung präsentieren
+* [ ] Umlage pro Mitglied berechnen (bei 150 Mitgliedern)
+* [ ] Beschluss fassen
+* [ ] Datenschutzkonzept erstellen
+
+=== Phase 4: Umsetzung
+
+* [ ] Förderanträge stellen (VOR Baubeginn!)
+* [ ] Aufträge vergeben
+* [ ] Transponder bestellen und an Mitglieder ausgeben
+* [ ] Datenschutzhinweis an alle Mitglieder

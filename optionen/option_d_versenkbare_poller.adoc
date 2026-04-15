@@ -1,0 +1,46 @@
+=== Option D: Versenkbare Poller (automatisch)
+
+Hydraulisch oder elektrisch betriebene Poller, die im Boden versenkt werden und per Transponder, Funkfernbedienung oder Schlüsselschalter gesteuert werden. Optisch sehr unauffällig, da im abgesenkten Zustand bündig mit der Fahrbahn.
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Poller inkl. Hydraulik-/Elektroantrieb (pro Stück)
+| 2.000 - 6.000 EUR
+
+| Erdarbeiten, Schacht, Entwässerung (pro Stück)
+| 1.500 - 3.000 EUR
+
+| Steuerung / Funkempfänger
+| 300 - 800 EUR
+
+| Stromanschluss (Erdkabel, Elektriker)
+| 800 - 2.000 EUR
+
+| *Gesamt pro Poller (installiert)*
+| *ca. 4.600 - 11.800 EUR*
+|===
+
+NOTE: Pro Zufahrt werden je nach Breite 1-3 Poller benötigt. Bei einer 3 m breiten Zufahrt typischerweise 2 Poller.
+
+Hersteller::
+CAME, FAAC, BFT, PILOMAT, URBACO
+
+Vorteile::
+* Optisch sehr unauffällig, kein Schrankenbaum im Weg
+* Hoher Vandalismus-Schutz (massive Stahlkonstruktion)
+* Kein Unterfahren oder Umfahren möglich
+* Kombinierbar mit RFID-Transpondern
+
+Nachteile::
+* Sehr hohe Anschaffungs- und Installationskosten
+* Aufwendige Erdarbeiten (Schacht, Drainage)
+* Frostanfällig -- Entwässerung im Schacht zwingend nötig, bei Eis kann der Poller blockieren
+* Wartungsintensiv (Hydrauliköl, Dichtungen, Schachtpflege)
+* Verschmutzung durch Laub, Sand, Streugut kann Mechanik blockieren
+* Reparaturen aufwendig (Erdarbeiten nötig)
+
+Bewertung::
+*Für den Kleingartenverein eher nicht empfehlenswert.* Die Kosten sind ca. 3-4x höher als bei einer Schranke, bei gleichzeitig höherem Wartungsaufwand und Frostrisiko. Sinnvoll eher im innerstädtischen Bereich oder bei repräsentativen Zufahrten, wo eine Schranke optisch stört.
