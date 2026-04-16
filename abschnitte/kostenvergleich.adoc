@@ -17,29 +17,29 @@
 | Parkplatz hält deutlich länger
 
 | Einmalkosten Sanierung (Asphalt)
-| 80.000 - 95.000 EUR
-| 80.000 - 95.000 EUR
+| {sa_realistisch_lo} - {sa_realistisch_hi} EUR
+| {sa_realistisch_lo} - {sa_realistisch_hi} EUR
 
 | Zutrittskontrolle (1 Schranke RFID)
 | 0 EUR
-| 6.000 - 13.000 EUR
+| {c_1x_gesamt_lo} - {c_1x_gesamt_hi} EUR
 
 | Beschilderung (Tonnage, Durchfahrt verboten)
 | 0 EUR
-| 130 - 520 EUR
+| {s_gesamt_lo} - {s_gesamt_hi} EUR
 
 | Nächste Sanierung (geschätzt in 10 Jahren)
-| 80.000 - 95.000 EUR
+| {sa_realistisch_lo} - {sa_realistisch_hi} EUR
 | Entfällt / stark reduziert
 
 | *Gesamtkosten über 20 Jahre*
-| *ca. 160.000 - 190.000 EUR*
-| *ca. 86.000 - 109.000 EUR*
+| *ca. {v20_ohne_lo} - {v20_ohne_hi} EUR*
+| *ca. {v20_mit_lo} - {v20_mit_hi} EUR*
 |===
 
 [NOTE]
 ====
-*Ergebnis:* Bereits *eine einzige Schranke plus Beschilderung* (ca. 6.000 - 13.500 EUR) kann eine zweite Sanierung (80.000 - 95.000 EUR) verhindern. Geschätzte Ersparnis über 20 Jahre: *70.000 - 80.000 EUR*.
+*Ergebnis:* Bereits *eine einzige Schranke plus Beschilderung* (ca. {c_1x_gesamt_lo} - {c_1x_gesamt_hi} EUR) kann eine zweite Sanierung ({sa_realistisch_lo} - {sa_realistisch_hi} EUR) verhindern. Geschätzte Ersparnis über 20 Jahre: *{v20_ersparnis_lo} - {v20_ersparnis_hi} EUR*.
 ====
 
 === Umlage-Rechnung (Beispiele)
@@ -48,31 +48,31 @@
 |===
 | Szenario
 | Gesamtkosten
-| Pro Mitglied (150)
+| Pro Mitglied ({mitglieder})
 
 | Nur Beschilderung (Sofortmaßnahme)
-| 300 EUR
-| 2 EUR
+| {uml_beschild_gesamt} EUR
+| {uml_beschild_pro} EUR
 
 | 1 Schranke RFID + Beschilderung
-| 9.800 EUR
-| 65 EUR
+| {uml_1s_gesamt} EUR
+| {uml_1s_pro} EUR
 
 | 2 Schranken RFID + Beschilderung
-| 17.800 EUR
-| 119 EUR
+| {uml_2s_gesamt} EUR
+| {uml_2s_pro} EUR
 
 | Nur Sanierung (Asphalt)
-| 85.000 EUR
-| 567 EUR
+| {uml_san_gesamt} EUR
+| {uml_san_pro} EUR
 
 | Sanierung + 1 Schranke + Beschilderung
-| 95.000 EUR
-| 633 EUR
+| {uml_san_1s_gesamt} EUR
+| {uml_san_1s_pro} EUR
 
 | Budget-Variante (Schotter + 1 Schranke + Beschilderung)
-| 55.000 EUR
-| 367 EUR
+| {uml_budget_gesamt} EUR
+| {uml_budget_pro} EUR
 |===
 
 TIP: Die Beschilderung (Tonnage-Begrenzung, Durchfahrt verboten) kostet fast nichts und kann *sofort* umgesetzt werden -- auch bevor über Schranken oder Sanierung entschieden wird.

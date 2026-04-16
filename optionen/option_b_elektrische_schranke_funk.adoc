@@ -1,4 +1,4 @@
-=== Option B: Elektrische Schranke mit Funkfernbedienung
+== Option B: Elektrische Schranke mit Funkfernbedienung
 
 [cols="2,1", options="header"]
 |===
@@ -6,19 +6,19 @@
 | Kosten
 
 | Schranke + Antrieb (z.B. CAME GARD 3, FAAC B614)
-| 1.500 - 4.500 EUR
+| {b_schranke_lo} - {b_schranke_hi} EUR
 
-| 150 Funkfernbedienungen (à 15-50 EUR)
-| 2.250 - 7.500 EUR
+| {mitglieder} Funkfernbedienungen (à 15-50 EUR)
+| {b_fernbedienungen_lo} - {b_fernbedienungen_hi} EUR
 
 | Stromanschluss (Erdkabel, Elektriker)
-| 800 - 2.000 EUR
+| {b_strom_lo} - {b_strom_hi} EUR
 
 | Installation
-| 500 - 1.500 EUR
+| {b_install_lo} - {b_install_hi} EUR
 
 | *Gesamt pro Schranke*
-| *5.050 - 15.500 EUR*
+| *{b_gesamt_lo} - {b_gesamt_hi} EUR*
 |===
 
 Vorteile::

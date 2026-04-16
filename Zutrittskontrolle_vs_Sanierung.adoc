@@ -1,7 +1,7 @@
 = Gartenfreunde am Schlagboom e.V. -- Parkplatz: Zutrittskontrolle vs. Sanierung
 Arbeitsgruppe Schranken aufstellen
-:revnumber: 1.0
-:revdate: 15.04.2026
+:revnumber: 1.1
+:revdate: 16.04.2026
 :revremark: Entscheidungsvorlage für die Mitgliederversammlung
 :doctype: article
 :title-page:
@@ -14,6 +14,8 @@ Arbeitsgruppe Schranken aufstellen
 :source-highlighter: rouge
 :lang: de
 :imagesdir: .
+
+include::_variablen.adoc[]
 
 [.lead]
 Entscheidungsvorlage für die Mitgliederversammlung: Zutrittskontrolle zum Vereinsparkplatz und Kostenschätzung Parkplatzsanierung.

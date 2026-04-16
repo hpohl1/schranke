@@ -1,4 +1,4 @@
-=== Option G: Manuelle Absperrpfosten (herausnehmbar/umklappbar)
+== Option G: Manuelle Absperrpfosten (herausnehmbar/umklappbar)
 
 Fest im Boden verankerte Pfosten, die manuell herausgenommen oder umgeklappt werden. Einfachste Form der Zufahrtssperre.
 
@@ -7,17 +7,14 @@ Fest im Boden verankerte Pfosten, die manuell herausgenommen oder umgeklappt wer
 | Position
 | Kosten
 
-| Herausnehmbarer Sperrpfosten (verzinkt, mit Bodenhülse)
-| 50 - 150 EUR/Stück
-
-| Umklappbarer Sperrpfosten (mit Dreikantschloss)
-| 80 - 250 EUR/Stück
+| Herausnehmbarer/umklappbarer Sperrpfosten (verzinkt)
+| {g_pfosten_lo} - {g_pfosten_hi} EUR/Stück
 
 | Bodenhülse + Einbau (pro Stück)
-| 50 - 150 EUR
+| {g_boden_lo} - {g_boden_hi} EUR
 
 | *Gesamt pro Pfosten*
-| *ca. 100 - 400 EUR*
+| *ca. {g_gesamt_lo} - {g_gesamt_hi} EUR*
 |===
 
 NOTE: Pro Zufahrt werden je nach Breite 2-4 Pfosten benötigt, um ein Durchfahren zu verhindern.
@@ -35,10 +32,10 @@ Vorteile::
 
 Nachteile::
 * Maximaler Komfortverlust -- jedes Mal aussteigen, Pfosten umklappen/herausnehmen, durchfahren, wieder einsetzen
-* Schlüsselmanagement bei 150 Mitgliedern (Dreikantschlüssel verteilen)
+* Schlüsselmanagement bei {mitglieder} Mitgliedern (Dreikantschlüssel verteilen)
 * Pfosten werden erfahrungsgemäß nicht wieder eingesetzt (Disziplin-Problem)
 * Bodenhülsen verschmutzen und rosten mit der Zeit
 * Kein echtes Zutrittskontrollsystem -- nur physische Barriere
 
 Bewertung::
-*Nur als absolute Minimallösung oder Übergangslösung geeignet.* Bei 150 Mitgliedern ist der tägliche Aufwand nicht zumutbar. Kann aber als schnelle, günstige Sofortmaßnahme dienen, bis eine richtige Zutrittskontrolle installiert ist.
+*Nur als absolute Minimallösung oder Übergangslösung geeignet.* Bei {mitglieder} Mitgliedern ist der tägliche Aufwand nicht zumutbar. Kann aber als schnelle, günstige Sofortmaßnahme dienen, bis eine richtige Zutrittskontrolle installiert ist.

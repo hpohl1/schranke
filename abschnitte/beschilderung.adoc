@@ -59,25 +59,25 @@ Damit bleibt die Möglichkeit offen, bei Vereinsarbeit (Container-Anlieferung et
 | Kosten
 
 | Verkehrszeichen 250 (Durchfahrt verboten), Aluminium, reflektierend
-| 30 - 80 EUR
+| {s_z250_lo} - {s_z250_hi} EUR
 
 | Zusatzzeichen "Berechtigte frei"
-| 20 - 50 EUR
+| {s_zusatz_lo} - {s_zusatz_hi} EUR
 
 | Verkehrszeichen 262 (Tonnage-Begrenzung), Aluminium, reflektierend
-| 30 - 80 EUR
+| {s_z262_lo} - {s_z262_hi} EUR
 
 | Schilderpfosten (verzinkt, mit Bodenhülse), pro Stück
-| 30 - 60 EUR
+| {s_pfosten_lo} - {s_pfosten_hi} EUR
 
 | Privatparkplatz-Hinweisschild (Aluminium, individuell bedruckt)
-| 20 - 50 EUR
+| {s_privat_lo} - {s_privat_hi} EUR
 
 | Montage (Eigenleistung möglich)
-| 0 - 200 EUR
+| {s_montage_lo} - {s_montage_hi} EUR
 
 | *Gesamt Beschilderung*
-| *ca. 130 - 520 EUR*
+| *ca. {s_gesamt_lo} - {s_gesamt_hi} EUR*
 |===
 
 TIP: Die Beschilderung ist die günstigste und schnellste Sofortmaßnahme. Sie kann unabhängig von der Schranken-Installation sofort umgesetzt werden und schafft bereits eine rechtliche Grundlage gegenüber der Stadt/Müllentsorgung.

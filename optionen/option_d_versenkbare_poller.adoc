@@ -1,4 +1,4 @@
-=== Option D: Versenkbare Poller (automatisch)
+== Option D: Versenkbare Poller (automatisch)
 
 Hydraulisch oder elektrisch betriebene Poller, die im Boden versenkt werden und per Transponder, Funkfernbedienung oder Schlüsselschalter gesteuert werden. Optisch sehr unauffällig, da im abgesenkten Zustand bündig mit der Fahrbahn.
 
@@ -8,19 +8,19 @@ Hydraulisch oder elektrisch betriebene Poller, die im Boden versenkt werden und 
 | Kosten
 
 | Poller inkl. Hydraulik-/Elektroantrieb (pro Stück)
-| 2.000 - 6.000 EUR
+| {d_poller_lo} - {d_poller_hi} EUR
 
 | Erdarbeiten, Schacht, Entwässerung (pro Stück)
-| 1.500 - 3.000 EUR
+| {d_erd_lo} - {d_erd_hi} EUR
 
 | Steuerung / Funkempfänger
-| 300 - 800 EUR
+| {d_steuerung_lo} - {d_steuerung_hi} EUR
 
 | Stromanschluss (Erdkabel, Elektriker)
-| 800 - 2.000 EUR
+| {d_strom_lo} - {d_strom_hi} EUR
 
 | *Gesamt pro Poller (installiert)*
-| *ca. 4.600 - 11.800 EUR*
+| *ca. {d_gesamt_lo} - {d_gesamt_hi} EUR*
 |===
 
 NOTE: Pro Zufahrt werden je nach Breite 1-3 Poller benötigt. Bei einer 3 m breiten Zufahrt typischerweise 2 Poller.

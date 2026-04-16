@@ -1,8 +1,8 @@
-=== Option C: Elektrische Schranke mit RFID-Transponder (EMPFOHLEN)
+== Option C: Elektrische Schranke mit RFID-Transponder (EMPFOHLEN)
 
 IMPORTANT: Dies ist die empfohlene Lösung für den Kleingartenverein.
 
-==== Kosten 1 Schranke
+=== Kosten 1 Schranke
 
 [cols="2,1", options="header"]
 |===
@@ -10,31 +10,31 @@ IMPORTANT: Dies ist die empfohlene Lösung für den Kleingartenverein.
 | Kosten
 
 | Schranke + Antrieb (Mittelklasse)
-| 2.500 - 4.500 EUR
+| {c_schranke_lo} - {c_schranke_hi} EUR
 
 | RFID-Lesegerät (wetterfest, IP65)
-| 500 - 1.200 EUR
+| {c_leser_lo} - {c_leser_hi} EUR
 
 | Steuerung / Controller
-| 300 - 800 EUR
+| {c_steuerung_lo} - {c_steuerung_hi} EUR
 
-| 150 Transponder (MIFARE DESFire, Schlüsselanhänger)
-| 600 - 1.200 EUR
+| {mitglieder} Transponder (MIFARE DESFire, Schlüsselanhänger)
+| {c_transponder_lo} - {c_transponder_hi} EUR
 
 | Software (Standalone, Einmalkauf)
-| 500 - 2.000 EUR
+| {c_software_lo} - {c_software_hi} EUR
 
 | Stromanschluss (Erdkabel, Elektriker)
-| 800 - 2.000 EUR
+| {c_strom_lo} - {c_strom_hi} EUR
 
 | Montage + Inbetriebnahme
-| 700 - 2.000 EUR
+| {c_montage_lo} - {c_montage_hi} EUR
 
 | *Gesamt 1 Schranke*
-| *ca. 6.000 - 13.000 EUR*
+| *ca. {c_1x_gesamt_lo} - {c_1x_gesamt_hi} EUR*
 |===
 
-==== Hochrechnung: 1 Schranke (empfohlen) vs. 2 Schranken (Maximum)
+=== Hochrechnung: 1 Schranke (empfohlen) vs. 2 Schranken (Maximum)
 
 [cols="2,1,1", options="header"]
 |===
@@ -43,36 +43,36 @@ IMPORTANT: Dies ist die empfohlene Lösung für den Kleingartenverein.
 | 2 Schranken (max.)
 
 | Schranken + Antriebe
-| 2.500 - 4.500
-| 5.000 - 9.000
+| {c_schranke_lo} - {c_schranke_hi}
+| {c_2x_schranke_lo} - {c_2x_schranke_hi}
 
 | Lesegeräte
-| 500 - 1.200
-| 1.000 - 2.400
+| {c_leser_lo} - {c_leser_hi}
+| {c_2x_leser_lo} - {c_2x_leser_hi}
 
 | Steuerung
-| 300 - 800
-| 600 - 1.600
+| {c_steuerung_lo} - {c_steuerung_hi}
+| {c_2x_steuerung_lo} - {c_2x_steuerung_hi}
 
-| 150 Transponder
-| 600 - 1.200
-| 600 - 1.200 (einmalig)
+| {mitglieder} Transponder
+| {c_transponder_lo} - {c_transponder_hi}
+| {c_transponder_lo} - {c_transponder_hi} (einmalig)
 
 | Software
-| 500 - 2.000
-| 500 - 2.000 (einmalig)
+| {c_software_lo} - {c_software_hi}
+| {c_software_lo} - {c_software_hi} (einmalig)
 
 | Stromanschlüsse
-| 800 - 2.000
-| 1.600 - 4.000
+| {c_strom_lo} - {c_strom_hi}
+| {c_2x_strom_lo} - {c_2x_strom_hi}
 
 | Installation
-| 700 - 2.000
-| 1.400 - 4.000
+| {c_montage_lo} - {c_montage_hi}
+| {c_2x_montage_lo} - {c_2x_montage_hi}
 
 | *Gesamt*
-| *6.000 - 13.000*
-| *10.700 - 24.200 EUR*
+| *{c_1x_gesamt_lo} - {c_1x_gesamt_hi}*
+| *{c_2x_gesamt_lo} - {c_2x_gesamt_hi} EUR*
 |===
 
 NOTE: Wenn die hintere Ausfahrt dauerhaft geschlossen wird, reicht *1 Schranke* aus. Das spart gegenüber dem ursprünglich geplanten Ausbau mit 4 Schranken erheblich.
@@ -83,15 +83,15 @@ Komfortabel, skalierbar, einzelne Transponder sperrbar, geringe laufende Kosten
 Nachteile::
 Initialer Invest höher, Stromanschluss nötig
 
-==== Laufende Kosten pro Jahr (pro Schranke)
+=== Laufende Kosten pro Jahr (pro Schranke)
 
-* Strom: 30 - 80 EUR
-* Wartung: 150 - 400 EUR
-* Ersatztransponder: 40 - 120 EUR
-* Reparaturrücklage: 100 - 300 EUR
-* *Gesamt: ca. 320 - 900 EUR/Jahr*
+* Strom: {lk_strom_lo} - {lk_strom_hi} EUR
+* Wartung: {lk_wartung_lo} - {lk_wartung_hi} EUR
+* Ersatztransponder: {lk_transponder_lo} - {lk_transponder_hi} EUR
+* Reparaturrücklage: {lk_ruecklage_lo} - {lk_ruecklage_hi} EUR
+* *Gesamt: ca. {lk_gesamt_lo} - {lk_gesamt_hi} EUR/Jahr*
 
-==== Empfohlene Produkte
+=== Empfohlene Produkte
 
 Hersteller::
 ELKA (DE), CAME, FAAC, magnetic Autocontrol

@@ -1,17 +1,26 @@
 @echo off
 chcp 65001 >nul 2>&1
-setlocal enabledelayedexpansion
 
 rem ============================================================
-rem  build-pdf.bat -- Erzeugt PDF aus AsciiDoc via Docker
+rem  build-pdf.bat -- Erzeugt PDF aus Zutrittskontrolle_vs_Sanierung.adoc
 rem
 rem  Verwendung:
-rem    build-pdf.bat                                       alle .adoc im Verzeichnis
-rem    build-pdf.bat Zutrittskontrolle_vs_Sanierung.adoc   bestimmte Datei
+rem    build-pdf.bat
 rem ============================================================
 
 set "DOCKER_IMAGE=asciidoctor/docker-asciidoctor:latest"
 set "WORKDIR=/documents"
+set "SOURCE=Zutrittskontrolle_vs_Sanierung.adoc"
+set "OUTPUT=Zutrittskontrolle_vs_Sanierung.pdf"
+
+rem -- Variablen aus kosten.yaml generieren --
+echo [INFO] Generiere Variablen aus kosten.yaml...
+python generate_variablen.py
+if errorlevel 1 (
+    echo [FEHLER] Variablen-Generierung fehlgeschlagen. Abbruch.
+    exit /b 1
+)
+echo.
 
 rem -- Pruefe ob Docker laeuft --
 docker info >nul 2>&1
@@ -19,18 +28,6 @@ if errorlevel 1 (
     echo [FEHLER] Docker ist nicht gestartet oder nicht installiert.
     echo Bitte Docker Desktop starten und erneut versuchen.
     exit /b 1
-)
-
-rem -- Bestimme Quelldateien --
-set "FILE_COUNT=0"
-if "%~1"=="" (
-    for %%F in (*.adoc) do set /a FILE_COUNT+=1
-    if !FILE_COUNT! equ 0 (
-        echo [FEHLER] Keine .adoc Dateien gefunden.
-        exit /b 1
-    )
-) else (
-    set "FILE_COUNT=1"
 )
 
 rem -- Docker-Image ziehen falls nicht vorhanden --
@@ -41,33 +38,7 @@ if errorlevel 1 (
 )
 
 rem -- PDF erzeugen --
-if "%~1"=="" (
-    for %%F in (*.adoc) do call :build_pdf "%%F"
-) else (
-    :argloop
-    if "%~1"=="" goto :done
-    call :build_pdf "%~1"
-    shift
-    goto :argloop
-)
-
-:done
-echo.
-echo [OK] Fertig.
-exit /b 0
-
-rem ============================================================
-:build_pdf
-rem ============================================================
-set "FILEPATH=%~1"
-set "BASENAME=%~n1"
-
-if not exist "%FILEPATH%" (
-    echo [FEHLER] Datei nicht gefunden: %FILEPATH%
-    exit /b 1
-)
-
-echo [INFO] Erzeuge PDF: %BASENAME%.pdf
+echo [INFO] Erzeuge PDF: %OUTPUT%
 
 docker run --rm ^
     -v "%cd%:%WORKDIR%" ^
@@ -84,12 +55,11 @@ docker run --rm ^
         -a toclevels=3 ^
         -a sectnums ^
         -a source-highlighter=rouge ^
-        -o "%BASENAME%.pdf" ^
-        "%FILEPATH%"
+        -o "%OUTPUT%" ^
+        "%SOURCE%"
 
-if exist "%BASENAME%.pdf" (
-    echo [OK] Erfolgreich erstellt: %BASENAME%.pdf
+if exist "%OUTPUT%" (
+    echo [OK] Erfolgreich erstellt: %OUTPUT%
 ) else (
-    echo [FEHLER] Fehler beim Erstellen von: %BASENAME%.pdf
+    echo [FEHLER] Fehler beim Erstellen von: %OUTPUT%
 )
-exit /b 0

@@ -1,0 +1,143 @@
+# =============================================================================
+# Kostendaten Kleingartenverein -- Single Source of Truth
+#
+# Alle Werte als [min, max] Spanne in EUR (bzw. m² bei Flächen).
+# Änderungen hier → generate_variablen.py → _variablen.adoc → PDF
+# =============================================================================
+
+mitglieder: 150
+
+# -----------------------------------------------------------------------------
+# Option A: Manuelle Schranke
+# -----------------------------------------------------------------------------
+option_a:
+  schranke: [400, 1200]
+  fundament: [100, 300]
+
+# -----------------------------------------------------------------------------
+# Option B: Elektrische Schranke mit Funkfernbedienung
+# -----------------------------------------------------------------------------
+option_b:
+  schranke_antrieb: [1500, 4500]
+  fernbedienungen_150: [2250, 7500]
+  stromanschluss: [800, 2000]
+  installation: [500, 1500]
+
+# -----------------------------------------------------------------------------
+# Option C: Elektrische Schranke mit RFID-Transponder (EMPFOHLEN)
+# -----------------------------------------------------------------------------
+option_c:
+  # Posten, die pro Schranke anfallen
+  pro_schranke:
+    schranke_antrieb: [2500, 4500]
+    lesegeraet: [500, 1200]
+    steuerung: [300, 800]
+    stromanschluss: [800, 2000]
+    montage: [700, 2000]
+  # Posten, die nur einmal anfallen (unabhängig von Schrankenanzahl)
+  einmalig:
+    transponder_150: [600, 1200]
+    software: [500, 2000]
+
+# -----------------------------------------------------------------------------
+# Option D: Versenkbare Poller
+# -----------------------------------------------------------------------------
+option_d:
+  poller_antrieb: [2000, 6000]
+  erdarbeiten_schacht: [1500, 3000]
+  steuerung: [300, 800]
+  stromanschluss: [800, 2000]
+
+# -----------------------------------------------------------------------------
+# Option E: Absperrkette
+# -----------------------------------------------------------------------------
+option_e:
+  manuell:
+    kettenpfosten_2: [150, 400]
+    absperrkette: [50, 150]
+    schloss: [20, 80]
+    fundamente_2: [100, 300]
+  elektrisch:
+    kettenantrieb: [1500, 3500]
+    steuerung_leser: [300, 1200]
+    stromanschluss: [800, 2000]
+    montage: [300, 800]
+
+# -----------------------------------------------------------------------------
+# Option F: Schiebetor / Flügeltor
+# -----------------------------------------------------------------------------
+option_f:
+  tor: [1500, 5000]
+  torantrieb: [500, 2000]
+  steuerung_leser: [300, 1200]
+  fundament_schiene: [500, 1500]
+  stromanschluss: [800, 2000]
+  montage: [500, 1500]
+
+# -----------------------------------------------------------------------------
+# Option G: Manuelle Absperrpfosten
+# -----------------------------------------------------------------------------
+option_g:
+  pfosten: [50, 250]       # min: herausnehmbar, max: umklappbar
+  bodenhuelse_einbau: [50, 150]
+
+# -----------------------------------------------------------------------------
+# Beschilderung
+# -----------------------------------------------------------------------------
+beschilderung:
+  zeichen_250: [30, 80]
+  zusatzzeichen: [20, 50]
+  zeichen_262: [30, 80]
+  schilderpfosten: [30, 60]
+  privatparkplatz: [20, 50]
+  montage: [0, 200]
+
+# -----------------------------------------------------------------------------
+# Flächenberechnung (m²)
+# -----------------------------------------------------------------------------
+flaeche:
+  stellplaetze_30: [375, 375]   # 30 × 2,5 × 5,0 = fix
+  fahrwege: [250, 350]
+  randbereiche: [75, 125]
+
+# -----------------------------------------------------------------------------
+# Sanierung Asphalt
+# -----------------------------------------------------------------------------
+sanierung_asphalt:
+  rueckbau_entsorgung: [9650, 17750]
+  erdarbeiten: [6400, 12000]
+  schottertragschicht: [20000, 32000]
+  asphaltdeckschicht: [22400, 32000]
+  verdichtung: [4000, 8000]
+  randeinfassung_120lfm: [3000, 4200]
+  entwaesserung_2gullys: [2550, 5800]
+  baustelleneinrichtung: [2000, 5000]
+
+# Realistischer Mittelwert (manuell geschätzt, nicht exakte Mitte)
+sanierung_asphalt_realistisch: [80000, 95000]
+
+# -----------------------------------------------------------------------------
+# Sanierung Pflaster
+# -----------------------------------------------------------------------------
+sanierung_pflaster:
+  rueckbau_entsorgung: [9650, 17750]
+  erdarbeiten_schotter: [30400, 52000]
+  pflasterbett_material: [12000, 24000]
+  verlegearbeiten: [40000, 64000]
+  randeinfassung: [3000, 4200]
+  entwaesserung_2gullys: [2550, 5800]
+  baustelleneinrichtung: [2000, 5000]
+
+# -----------------------------------------------------------------------------
+# Sanierung Schotter (Pauschal)
+# -----------------------------------------------------------------------------
+sanierung_schotter: [35000, 55000]
+
+# -----------------------------------------------------------------------------
+# Laufende Kosten pro Schranke/Jahr
+# -----------------------------------------------------------------------------
+laufende_kosten:
+  strom: [30, 80]
+  wartung: [150, 400]
+  ersatztransponder: [40, 120]
+  reparaturruecklage: [100, 300]

@@ -1,4 +1,4 @@
-=== Option A: Manuelle Schranke (Schlüssel/Dreikant)
+== Option A: Manuelle Schranke (Schlüssel/Dreikant)
 
 [cols="2,1", options="header"]
 |===
@@ -6,17 +6,17 @@
 | Kosten
 
 | Schranke mit Gasdruckfeder, abschließbar
-| 400 - 1.200 EUR
+| {a_schranke_lo} - {a_schranke_hi} EUR
 
 | Fundament
-| 100 - 300 EUR
+| {a_fundament_lo} - {a_fundament_hi} EUR
 
 | *Gesamt pro Schranke*
-| *500 - 1.500 EUR*
+| *{a_gesamt_lo} - {a_gesamt_hi} EUR*
 |===
 
 Vorteile::
 Kein Strom nötig, wartungsfrei, keine laufenden Kosten, DSGVO-unproblematisch
 
 Nachteile::
-Jeder muss aussteigen, Schlüsselmanagement bei 150 Mitgliedern schwierig, Schranke bleibt oft offen stehen
+Jeder muss aussteigen, Schlüsselmanagement bei {mitglieder} Mitgliedern schwierig, Schranke bleibt oft offen stehen
