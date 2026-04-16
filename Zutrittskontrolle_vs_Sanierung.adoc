@@ -20,12 +20,25 @@ Entscheidungsvorlage für die Mitgliederversammlung: Zutrittskontrolle zum Verei
 
 == Ausgangslage
 
-* Parkplatz für ca. 30 Fahrzeuge
-* 150 Vereinsmitglieder benötigen Zugang
+* *Betrifft nur den Parkplatz am Vereinshaus* (ca. 30 Stellplätze, befestigt)
+* Zweiter Parkplatz (Sandplatz) ist nicht betroffen -- keine Fremdparker, keine Schäden, kein Handlungsbedarf
+* 150 Vereinsmitglieder benötigen Zugang zum Vereinshaus-Parkplatz
 * Untergrund durch städtische Mülltransporter beschädigt (gerissen, Siele defekt)
 * 2 Gullydeckel/Siele müssen erneuert werden
 * Zutrittskontrolle muss DSGVO-konform sein
-* Bedarf: 1 Schranke initial, später 3-4 Schranken
+
+=== Empfehlung: Hintere Ausfahrt dauerhaft schließen
+
+Es handelt sich bei der hinteren Ausfahrt weder um eine Feuerwehrzufahrt noch liegt eine offizielle Anordnung für die Zufahrtsregelung vor. Daher besteht die Möglichkeit, die hintere Ausfahrt *dauerhaft zu schließen*. Dadurch:
+
+* Nur noch *1 Ein-/Ausfahrt* zu sichern (statt 2)
+* 2-3 zusätzliche Stellplätze entstehen
+* Kosten für Zutrittskontrolle sinken erheblich
+* Die verbleibende Zufahrt ist breit genug für LKW-Zufahrt (z.B. Container bei Vereinsarbeit)
+
+NOTE: Zur Sicherheit sollte formal geprüft werden, ob die hintere Zufahrt als Feuerwehrzufahrt oder Rettungsweg ausgewiesen ist. Falls nicht, steht einer dauerhaften Schließung nichts im Wege.
+
+Bedarf Zutrittskontrolle: *1 Schranke/Kette (empfohlen)*, maximal 2
 
 <<<
 
@@ -56,6 +69,10 @@ include::abschnitte/kostenvergleich.adoc[]
 <<<
 
 include::abschnitte/dsgvo.adoc[]
+
+<<<
+
+include::abschnitte/beschilderung.adoc[]
 
 <<<
 

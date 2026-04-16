@@ -1,29 +1,38 @@
 == Empfohlenes Vorgehen -- Nächste Schritte
 
-=== Phase 1: Informationssammlung (jetzt)
+=== Phase 0: Sofortmaßnahme (kann sofort umgesetzt werden)
 
-* [ ] Genaue Vermessung des Parkplatzes (m^2^)
-* [ ] Klären: Wie viele Zufahrten müssen gesichert werden? (3 oder 4?)
-* [ ] Prüfen: Gibt es Stromanschlüsse am Parkplatz?
+* [ ] *Beschilderung beschaffen und aufstellen:* Durchfahrt-verboten-Schild + Tonnage-Begrenzung an der Einfahrt
+* [ ] Stadt/Müllentsorgung schriftlich informieren, dass der Parkplatz ab sofort gewichtsbeschränkt ist und schwere Fahrzeuge nur nach Rücksprache mit dem Vorstand zufahren dürfen
+* [ ] Dokumentation der bestehenden Schäden (Fotos, Datum) für eventuelle Schadensersatzansprüche gegenüber der Stadt
+
+=== Phase 1: Informationssammlung
+
+* [ ] Formal prüfen: Ist die hintere Ausfahrt als Feuerwehrzufahrt oder Rettungsweg ausgewiesen?
+* [ ] Falls nein: Beschluss fassen, hintere Ausfahrt dauerhaft zu schließen (2-3 zusätzliche Stellplätze)
+* [ ] Genaue Vermessung des Parkplatzes am Vereinshaus (m^2^)
+* [ ] Prüfen: Gibt es einen Stromanschluss am Parkplatz?
 * [ ] Grundstückseigentümer klären (Kommune?)
-* [ ] Fördermöglichkeiten beim Landesverband anfragen
+* [ ] Fördermöglichkeiten beim LGH anfragen (Investitionsfonds, Tel. 040/500 56 40)
+* [ ] Beim Bezirksamt (Abt. Stadtgrün) vorsprechen -- Schäden durch städtische Müllfahrzeuge schildern
 
 === Phase 2: Angebote einholen
 
 * [ ] 3 Angebote für Parkplatzsanierung (Tiefbau-Firmen)
-* [ ] 3 Angebote für Zutrittskontrolle (Suchbegriffe: "Schrankentechnik", "Zutrittskontrolle Parkplatz" + eure Region)
-* [ ] Ggf. kombiniertes Angebot (Sanierung + Schranken gleichzeitig)
+* [ ] 3 Angebote für Zutrittskontrolle (Suchbegriffe: "Schrankentechnik", "Zutrittskontrolle Parkplatz" + Hamburg)
+* [ ] Ggf. kombiniertes Angebot (Sanierung + Schranke gleichzeitig)
 
 === Phase 3: Entscheidung im Verein
 
 * [ ] Kostenvergleich in der Mitgliederversammlung präsentieren
 * [ ] Umlage pro Mitglied berechnen (bei 150 Mitgliedern)
 * [ ] Beschluss fassen
-* [ ] Datenschutzkonzept erstellen
+* [ ] Datenschutzkonzept erstellen (falls RFID-Lösung)
 
 === Phase 4: Umsetzung
 
 * [ ] Förderanträge stellen (VOR Baubeginn!)
 * [ ] Aufträge vergeben
+* [ ] Hintere Ausfahrt schließen (falls beschlossen)
 * [ ] Transponder bestellen und an Mitglieder ausgeben
 * [ ] Datenschutzhinweis an alle Mitglieder

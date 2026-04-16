@@ -1,6 +1,6 @@
 == Kostenvergleich -- Die entscheidende Frage
 
-=== Szenario: Zutrittskontrolle STATT Sanierung
+=== Szenario: Zutrittskontrolle STATT erneuter Sanierung
 
 [cols="2,1,1", options="header"]
 |===
@@ -20,9 +20,13 @@
 | 80.000 - 95.000 EUR
 | 80.000 - 95.000 EUR
 
-| Zutrittskontrolle (4 Schranken)
+| Zutrittskontrolle (1 Schranke RFID)
 | 0 EUR
-| 20.000 - 44.000 EUR
+| 6.000 - 13.000 EUR
+
+| Beschilderung (Tonnage, Durchfahrt verboten)
+| 0 EUR
+| 130 - 520 EUR
 
 | Nächste Sanierung (geschätzt in 10 Jahren)
 | 80.000 - 95.000 EUR
@@ -30,12 +34,12 @@
 
 | *Gesamtkosten über 20 Jahre*
 | *ca. 160.000 - 190.000 EUR*
-| *ca. 100.000 - 140.000 EUR*
+| *ca. 86.000 - 109.000 EUR*
 |===
 
 [NOTE]
 ====
-*Ergebnis:* Die Zutrittskontrolle amortisiert sich, wenn sie eine weitere Sanierung verhindert oder deutlich verzögert. Geschätzte Ersparnis über 20 Jahre: *50.000 - 60.000 EUR*.
+*Ergebnis:* Bereits *eine einzige Schranke plus Beschilderung* (ca. 6.000 - 13.500 EUR) kann eine zweite Sanierung (80.000 - 95.000 EUR) verhindern. Geschätzte Ersparnis über 20 Jahre: *70.000 - 80.000 EUR*.
 ====
 
 === Umlage-Rechnung (Beispiele)
@@ -46,19 +50,29 @@
 | Gesamtkosten
 | Pro Mitglied (150)
 
+| Nur Beschilderung (Sofortmaßnahme)
+| 300 EUR
+| 2 EUR
+
+| 1 Schranke RFID + Beschilderung
+| 9.800 EUR
+| 65 EUR
+
+| 2 Schranken RFID + Beschilderung
+| 17.800 EUR
+| 119 EUR
+
 | Nur Sanierung (Asphalt)
 | 85.000 EUR
 | 567 EUR
 
-| Nur Zutrittskontrolle (4 Schranken, Mittelwert)
-| 32.000 EUR
-| 213 EUR
+| Sanierung + 1 Schranke + Beschilderung
+| 95.000 EUR
+| 633 EUR
 
-| Sanierung + Zutrittskontrolle
-| 117.000 EUR
-| 780 EUR
-
-| Budget-Variante (Schotter + 1 Schranke RFID)
+| Budget-Variante (Schotter + 1 Schranke + Beschilderung)
 | 55.000 EUR
 | 367 EUR
 |===
+
+TIP: Die Beschilderung (Tonnage-Begrenzung, Durchfahrt verboten) kostet fast nichts und kann *sofort* umgesetzt werden -- auch bevor über Schranken oder Sanierung entschieden wird.
