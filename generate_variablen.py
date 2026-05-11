@@ -104,7 +104,9 @@ def load_and_calculate(yaml_path: Path) -> dict[str, str]:
 
     attrs: dict[str, str] = {}
     mitglieder = data["mitglieder"]
+    einfahrten = data.get("einfahrten", 1)
     attrs["mitglieder"] = str(mitglieder)
+    attrs["einfahrten"] = str(einfahrten)
 
     def add(prefix: str, r: Range):
         attrs[f"{prefix}_lo"] = fmt(r.lo)
@@ -190,17 +192,42 @@ def load_and_calculate(yaml_path: Path) -> dict[str, str]:
     em = data["option_e"]["manuell"]
     ee = data["option_e"]["elektrisch"]
 
-    e_pfosten = R(em["kettenpfosten_2"])
+    e_pfosten = R(em["sperrpfosten_set"])
+    e_zylinder = R(em["profilhalbzylinder"])
     e_kette = R(em["absperrkette"])
-    e_schloss = R(em["schloss"])
+    e_reflektor = R(em["reflektoren"])
     e_fundamente = R(em["fundamente_2"])
-    e_manuell = e_pfosten + e_kette + e_schloss + e_fundamente
+    e_montage = R(em["montage"])
+    e_manuell = e_pfosten + e_zylinder + e_kette + e_reflektor + e_fundamente + e_montage
 
     add("e_pfosten", e_pfosten)
+    add("e_zylinder", e_zylinder)
     add("e_kette", e_kette)
-    add("e_schloss", e_schloss)
+    add("e_reflektor", e_reflektor)
     add("e_fundamente", e_fundamente)
+    add("e_montage", e_montage)
     add("e_manuell_gesamt", e_manuell)
+
+    # 3 Einfahrten -- Hardware skaliert linear, Schließanlagen-Setup einmalig
+    e_pfosten_3 = einfahrten * e_pfosten
+    e_zylinder_3 = einfahrten * e_zylinder
+    e_kette_3 = einfahrten * e_kette
+    e_reflektor_3 = einfahrten * e_reflektor
+    e_fundamente_3 = einfahrten * e_fundamente
+    e_montage_3 = einfahrten * e_montage
+    e_schliessanlage_setup = Range(0, 150)  # einmalig: Sicherungskartennachweis, Versand, ggf. Setup-Pauschale
+    e_3einf = (e_pfosten_3 + e_zylinder_3 + e_kette_3 + e_reflektor_3
+               + e_fundamente_3 + e_montage_3 + e_schliessanlage_setup)
+
+    add("e_pfosten_3", e_pfosten_3)
+    add("e_zylinder_3", e_zylinder_3)
+    add("e_kette_3", e_kette_3)
+    add("e_reflektor_3", e_reflektor_3)
+    add("e_fundamente_3", e_fundamente_3)
+    add("e_montage_3", e_montage_3)
+    add("e_schliessanlage_setup", e_schliessanlage_setup)
+    add("e_3einf_gesamt", e_3einf)
+    add_scalar("e_3einf_pro_mitglied", round(e_3einf.mid / mitglieder))
 
     e_antrieb = R(ee["kettenantrieb"])
     e_steuerung = R(ee["steuerung_leser"])

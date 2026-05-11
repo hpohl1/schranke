@@ -1,17 +1,29 @@
 @echo off
 chcp 65001 >nul 2>&1
+setlocal enabledelayedexpansion
 
 rem ============================================================
 rem  build-pdf.bat -- Erzeugt PDF aus Zutrittskontrolle_vs_Sanierung.adoc
-rem
-rem  Verwendung:
-rem    build-pdf.bat
+rem  Dateiname enthält die Versionsnummer aus :revnumber:
 rem ============================================================
 
 set "DOCKER_IMAGE=asciidoctor/docker-asciidoctor:latest"
 set "WORKDIR=/documents"
-set "SOURCE=Zutrittskontrolle_vs_Sanierung.adoc"
-set "OUTPUT=Zutrittskontrolle_vs_Sanierung.pdf"
+if "%~1"=="" (
+    set "SOURCE=Zutrittskontrolle_vs_Sanierung.adoc"
+) else (
+    set "SOURCE=%~1"
+)
+
+rem -- Versionsnummer aus .adoc lesen --
+set "VERSION="
+for /f "tokens=2 delims= " %%V in ('findstr /b ":revnumber:" %SOURCE%') do set "VERSION=%%V"
+if "%VERSION%"=="" (
+    echo [FEHLER] Keine :revnumber: in %SOURCE% gefunden.
+    exit /b 1
+)
+for %%F in (%SOURCE%) do set "BASENAME=%%~nF"
+set "OUTPUT=%BASENAME%_v%VERSION%.pdf"
 
 rem -- Variablen aus kosten.yaml generieren --
 echo [INFO] Generiere Variablen aus kosten.yaml...

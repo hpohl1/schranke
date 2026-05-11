@@ -1,0 +1,48 @@
+== Montage und Installation
+
+=== Vorbereitung
+
+. *Sicherungskarte der Vereins-Schließanlage* heraussuchen (für Bestellung der Halbzylinder)
+. Einfahrtsbreiten an allen {einfahrten} Einfahrten exakt vermessen → bestimmt Kettenlänge
+. Standorte der Pfosten markieren (Mindestabstand zur Fahrbahn beachten, kein Überstand in den Gehweg)
+. Untergrund prüfen: Asphalt, Pflaster oder Erdreich → entscheidet über Aufdübeln vs. Einbetonieren
+
+=== Bestellprozess Profilhalbzylinder
+
+Für jede Einfahrt wird ein Profilhalbzylinder benötigt. Bei Bestellung beim Schließanlagen-Hersteller (oder autorisierten Fachhändler) folgende Angaben machen:
+
+* Anlagen-Nummer / Schließungsnummer (steht auf der Sicherungskarte)
+* Bauform: *Profilhalbzylinder*, Außenmaß typischerweise 10/30 oder 10/40 mm
+* Gleichschließend zur bestehenden Anlage
+* *Funktion: Schlüsselzwang (Schlüsselabzugssperre)* -- ausdrücklich angeben
+* Außenausführung mit Wetterschutz / IP-Schutzklasse
+* Anzahl: {einfahrten} Stück (zzgl. ggf. Reservezylinder)
+
+Lieferzeit: typischerweise 2-4 Wochen.
+
+=== Montage Pfosten
+
+. Beton-Fundamente setzen (Frosttiefe 80 cm in Hamburg) -- *bei Einbetonierung*
+. Alternativ: Bodenplatten dübeln (auf vorhandenem Untergrund) -- schneller, aber weniger stabil
+. Pfosten ausrichten (Senkrechte mit Wasserwaage prüfen, Abstand passend zur Kettenlänge)
+. Nach Aushärten des Betons (24-48 h): Profilhalbzylinder einsetzen, Funktionstest (Schlüssel rein, Kette einhängen, abschließen, Schlüssel abziehbar? -- Kette aushängen, Schlüssel steckt fest? ✓)
+
+=== Empfohlene Eigenleistungen
+
+* Vermessung und Standortmarkierung (Bauhof-Team)
+* Aushub für Fundamente (Bauhof-Team)
+* Pfostenmontage und Ausrichtung
+* Anbringung Reflektoren
+
+=== Empfohlene Fremdleistungen
+
+* Eventuell: Asphaltkernbohrung (falls Fundamente in vorhandene Asphaltdecke gesetzt werden)
+* Gegebenenfalls: Anpassung der Halbzylinder durch Schlüsseldienst (falls Hersteller kein Komplettpaket liefert)
+
+=== Bauliche Hinweise
+
+[WARNING]
+====
+* Vor dem Aushub von Fundamenten: *Leitungsauskunft einholen* (Strom, Wasser, Telekom). In Hamburg über die jeweiligen Versorger oder zentrale Plattformen.
+* Bei Einfahrten in unmittelbarer Nähe zu Bestandssielen: Mindestabstand 1 m zur Sielleitung einhalten.
+====

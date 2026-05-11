@@ -6,6 +6,7 @@
 # =============================================================================
 
 mitglieder: 150
+einfahrten: 3
 
 # -----------------------------------------------------------------------------
 # Option A: Manuelle Schranke
@@ -49,14 +50,21 @@ option_d:
   stromanschluss: [800, 2000]
 
 # -----------------------------------------------------------------------------
-# Option E: Absperrkette
+# Option E: Absperrkette (manuell -- mit Vereins-Schließanlage)
+#
+# Profilhalbzylinder wird vom Schließanlagen-Hersteller in die bestehende
+# Vereins-Schließanlage integriert (gleicher Schlüssel wie Klohäuschen).
+# Schlüsselzwang: Schlüssel kann erst abgezogen werden, wenn die Kette
+# wieder eingehängt und das Schloss verriegelt ist.
 # -----------------------------------------------------------------------------
 option_e:
   manuell:
-    kettenpfosten_2: [150, 400]
-    absperrkette: [50, 150]
-    schloss: [20, 80]
-    fundamente_2: [100, 300]
+    sperrpfosten_set: [250, 600]      # 2 Pfosten (1× mit Schloss-Aufnahme, 1× mit Ketten-Öse), Stahl verzinkt
+    profilhalbzylinder: [60, 150]     # mit Schlüsselzwang, in bestehende Schließanlage integriert
+    absperrkette: [50, 150]           # 4-6 m, verzinkt, 8-10 mm
+    reflektoren: [20, 60]             # Warnmarkierung Kette (DIN-konform)
+    fundamente_2: [100, 300]          # Beton + Bodenhülsen, 2 Fundamente
+    montage: [0, 300]                 # 0 = Eigenleistung, max = Fachbetrieb
   elektrisch:
     kettenantrieb: [1500, 3500]
     steuerung_leser: [300, 1200]

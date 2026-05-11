@@ -1,4 +1,4 @@
-== Option G: Manuelle Absperrpfosten (herausnehmbar/umklappbar)
+== Option H: Manuelle Absperrpfosten (herausnehmbar/umklappbar)
 
 Fest im Boden verankerte Pfosten, die manuell herausgenommen oder umgeklappt werden. Einfachste Form der Zufahrtssperre.
 

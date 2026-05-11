@@ -1,0 +1,44 @@
+== Nächste Schritte
+
+. *Beschluss in der Mitgliederversammlung* einholen (Budget-Rahmen ca. {e_3einf_gesamt_lo} - {e_3einf_gesamt_hi} EUR, Umlage ca. {e_3einf_pro_mitglied} EUR/Mitglied)
+. *Sicherungskarte* der Vereins-Schließanlage heraussuchen, Hersteller / Anlage identifizieren
+. *Einfahrtsbreiten ausmessen* an allen {einfahrten} Einfahrten → Kettenlänge bestimmen
+. *Drei Angebote* einholen:
+.. Sperrpfosten + Kette + Reflektoren (Schake-Vertrieb, alternativ Online-Fachhändler)
+.. Profilhalbzylinder mit Schlüsselzwang über den Schließanlagen-Hersteller
+.. Bei Fremdmontage: lokaler Metallbau- oder Schlüsselbetrieb in Hamburg
+. *Bestellung* der Halbzylinder zuerst aufgeben (Lieferzeit 2-4 Wochen) -- parallel Pfosten und Kette bestellen
+. *Bauausschuss* setzt mit Bauhof-Team Standorte und Fundamente
+. Nach Lieferung: Pfosten setzen, Halbzylinder einsetzen, Funktionstest aller {einfahrten} Einfahrten
+. *Beschilderung* aufstellen (siehe Beschilderungs-Kapitel der Hauptvorlage)
+. *Inbetriebnahme* mit Information an alle {mitglieder} Mitglieder (Aushang, Rundmail)
+
+=== Offene Punkte
+
+* Sicherungskarte und Hersteller der bestehenden Schließanlage müssen identifiziert werden
+* Untergrund an allen {einfahrten} Einfahrten prüfen (Asphalt / Pflaster / Erde)
+* Genehmigungspflicht klären, falls Pfosten in öffentlichen Raum hineinragen (eher unwahrscheinlich, aber prüfen)
+* Reservezylinder einplanen (1-2 Stück) für Defekte / Verlust
+
+=== Verantwortlichkeiten (Vorschlag)
+
+[cols="2,3", options="header"]
+|===
+| Rolle
+| Aufgabe
+
+| AG-Leitung "Schranken aufstellen"
+| Beschluss vorbereiten, Angebote einholen, Bestellungen koordinieren
+
+| Bauhof-Team
+| Vermessung, Standortmarkierung, Aushub, Pfostenmontage
+
+| Vorstand
+| Bestellung der Halbzylinder beim Schließanlagen-Hersteller (Sicherungskarte!)
+
+| Kassenwart
+| Umlage organisieren, Budget freigeben
+
+| Schriftführung
+| Mitgliederinformation, Aushänge zur Inbetriebnahme
+|===

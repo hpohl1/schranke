@@ -1,65 +1,67 @@
-== Option E: Absperrkette (manuell oder elektrisch)
+== Option E: Absperrkette (manuell, mit Vereins-Schließanlage)
 
-Kette, die zwischen zwei Pfosten gespannt wird und die Zufahrt versperrt. Erhältlich als einfache manuelle Variante (Vorhängeschloss) oder als elektrisch absenkbare Kette mit Fernbedienung/Transponder.
+Absperrkette zwischen zwei Sperrpfosten, verriegelt mit einem *Profilhalbzylinder*, der in die *bestehende Vereins-Schließanlage* integriert wird. Jedes Mitglied nutzt seinen vorhandenen Vereinsschlüssel (z.B. Klohäuschen-Schlüssel) -- es muss kein zusätzlicher Schlüssel ausgegeben werden.
+
+[IMPORTANT]
+.Zentrale Sicherheitsfunktion: Schlüsselzwang
+====
+Der Profilhalbzylinder wird mit *Schlüsselzwang* (auch "Schlüsselabzugssperre") bestellt. Das bedeutet: *Der Schlüssel kann erst dann abgezogen werden, wenn die Kette wieder eingehängt und das Schloss verriegelt ist.*
+
+So bleibt die Zufahrt nie versehentlich offen, weil ein Mitglied "schnell durchgefahren und vergessen hat zuzumachen".
+====
 
 [cols="2,1", options="header"]
 |===
 | Position
 | Kosten
 
-| *Manuelle Variante*
-|
-
-| Kettenpfosten (2 Stück, verzinkt/Edelstahl)
+| Sperrpfosten-Set, 2 Stück, Stahl verzinkt +
+(1× mit Schloss-Aufnahme, 1× mit Ketten-Öse)
 | {e_pfosten_lo} - {e_pfosten_hi} EUR
 
-| Absperrkette (3-6 m, verzinkt)
+| Profilhalbzylinder mit Schlüsselzwang +
+(in bestehende Schließanlage integriert)
+| {e_zylinder_lo} - {e_zylinder_hi} EUR
+
+| Absperrkette, 4-6 m, verzinkt, 8-10 mm
 | {e_kette_lo} - {e_kette_hi} EUR
 
-| Vorhängeschloss / Dreikantschloss
-| {e_schloss_lo} - {e_schloss_hi} EUR
+| Reflektoren / Warnmarkierung Kette
+| {e_reflektor_lo} - {e_reflektor_hi} EUR
 
-| Fundamente (2 Stück)
+| Fundamente, 2 Stück (Beton + Bodenhülsen)
 | {e_fundamente_lo} - {e_fundamente_hi} EUR
 
-| *Gesamt manuell*
+| Montage +
+(0 EUR = Eigenleistung, max = Fachbetrieb)
+| {e_montage_lo} - {e_montage_hi} EUR
+
+| *Gesamt*
 | *ca. {e_manuell_gesamt_lo} - {e_manuell_gesamt_hi} EUR*
-
-| *Elektrische Variante*
-|
-
-| Elektrischer Kettenantrieb inkl. Pfosten
-| {e_antrieb_lo} - {e_antrieb_hi} EUR
-
-| Steuerung + Funkempfänger oder RFID-Leser
-| {e_steuerung_lo} - {e_steuerung_hi} EUR
-
-| Stromanschluss
-| {e_estrom_lo} - {e_estrom_hi} EUR
-
-| Montage
-| {e_emontage_lo} - {e_emontage_hi} EUR
-
-| *Gesamt elektrisch*
-| *ca. {e_elektrisch_gesamt_lo} - {e_elektrisch_gesamt_hi} EUR*
 |===
 
-Hersteller::
-ELKA, CAME, FAAC, diverse Metallbau-Betriebe (manuelle Variante)
+Hersteller / Bezugsquellen::
+* *Sperrpfosten:* Schake, WSS, Mauer, BUMAT (Edelstahl-/Stahl-Sperrpfosten mit Halbzylinder-Aufnahme)
+* *Profilhalbzylinder:* über den Schließanlagen-Hersteller des Vereins (gleiche Schließung wie vorhandener Vereinsschlüssel; mit Option "Schlüsselzwang" / "Schlüsselabzugssperre" bestellen)
+* *Kette + Reflektoren:* Baumarkt, Industriebedarf
 
 Vorteile::
-* Günstigste aller Absperr-Optionen (manuell)
+* *Günstigste aller Absperr-Optionen*
+* *Kein zusätzliches Schlüsselmanagement* -- jedes der {mitglieder} Mitglieder hat den Schlüssel bereits in der Tasche
+* *Schlüsselzwang* verhindert versehentlich offen gelassene Zufahrt
 * Einfache Installation, wenig Platzbedarf
+* Kein Stromanschluss nötig
 * Kein Schrankenbaum, der brechen kann
-* Elektrische Variante mit Transponder kombinierbar
+* Eigenmontage durch Vereinsmitglieder möglich (spart bis zu {e_montage_hi} EUR)
 * Gut geeignet für schmale Zufahrten
 
 Nachteile::
-* Geringere Abschreckungswirkung als Schranke
-* Leichter überwindbar (Kette kann angehoben/überfahren werden)
-* Manuelle Variante: Aussteigen und Aufschließen nötig
-* Bei Dunkelheit schlecht sichtbar (Reflektoren/Warnmarkierung nötig)
-* Durchhängende Kette kann Fahrzeuge beschädigen
+* Jeder muss aussteigen, aufschließen, Kette ablegen, durchfahren, Kette wieder einhängen, abschließen
+* Geringere Abschreckungswirkung als eine Schranke
+* Leichter überwindbar (Kette kann angehoben oder überfahren werden)
+* Bei Dunkelheit schlecht sichtbar -- Reflektoren/Warnmarkierung Pflicht
+* Durchhängende Kette kann Fahrzeuge beschädigen (Lackschäden)
+* Profilhalbzylinder muss vom Schließanlagen-Hersteller passend zur bestehenden Anlage gefertigt werden (Lieferzeit beachten)
 
 Bewertung::
-*Gute Budget-Option, besonders als Ergänzung.* Die manuelle Kette eignet sich gut für selten genutzte Nebenzufahrten. Die elektrische Variante ist eine preiswerte Alternative zur Schranke, bietet aber weniger Sicherheit. Für die Hauptzufahrt eher eine Schranke empfehlenswert, für Nebenzufahrten kann die Kette eine kostengünstige Lösung sein.
+*Beste Budget-Option für den Verein.* Durch die Integration in die vorhandene Schließanlage entfällt das größte Problem aller Schlüssellösungen (Schlüsselverwaltung für 150 Mitglieder), und der Schlüsselzwang löst das zweitgrößte Problem (vergessenes Abschließen). Für die Hauptzufahrt nicht so komfortabel wie eine elektrische Lösung -- aber 80-90 % günstiger und mit minimalem Wartungsaufwand.

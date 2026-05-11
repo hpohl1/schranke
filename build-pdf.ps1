@@ -1,17 +1,33 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Erzeugt PDF aus Zutrittskontrolle_vs_Sanierung.adoc via Docker.
+    Erzeugt PDF aus einer .adoc-Quelldatei via Docker.
+    Dateiname enthält die Versionsnummer aus :revnumber:
+
+.PARAMETER Source
+    Pfad zur .adoc-Datei. Default: Zutrittskontrolle_vs_Sanierung.adoc
 
 .EXAMPLE
     .\build-pdf.ps1
+    .\build-pdf.ps1 -Source Kettenabsperrung_Umsetzung.adoc
 #>
+
+param(
+    [string]$Source = "Zutrittskontrolle_vs_Sanierung.adoc"
+)
 
 $ErrorActionPreference = "Stop"
 $DockerImage = "asciidoctor/docker-asciidoctor:latest"
 $WorkDir = "/documents"
-$Source = "Zutrittskontrolle_vs_Sanierung.adoc"
-$Output = "Zutrittskontrolle_vs_Sanierung.pdf"
+
+# -- Versionsnummer aus .adoc lesen --
+$Version = (Select-String -Path $Source -Pattern "^:revnumber:\s+(.+)$").Matches.Groups[1].Value
+if (-not $Version) {
+    Write-Host "[FEHLER] Keine :revnumber: in $Source gefunden." -ForegroundColor Red
+    exit 1
+}
+$BaseName = [System.IO.Path]::GetFileNameWithoutExtension($Source)
+$Output = "${BaseName}_v${Version}.pdf"
 
 # -- Variablen aus kosten.yaml generieren --
 Write-Host "[INFO] Generiere Variablen aus kosten.yaml..." -ForegroundColor Yellow

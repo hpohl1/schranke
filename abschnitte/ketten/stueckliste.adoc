@@ -1,0 +1,53 @@
+== Stückliste pro Einfahrt
+
+Eine Einfahrt benötigt folgende Komponenten:
+
+[cols="3,2,1,1", options="header"]
+|===
+| Position
+| Beschreibung
+| Anzahl
+| Kosten (EUR)
+
+| Sperrpfosten mit Schloss-Aufnahme
+| Stahl verzinkt oder Edelstahl, Vierkant 70x70 mm oder Rundrohr Ø 60-76 mm, Höhe ca. 900-1.000 mm, mit Aufnahme für Profilhalbzylinder, integrierte Ketten-Öse
+| 1
+| 130 - 350
+
+| Sperrpfosten als Anschlag (Gegenstück)
+| gleiches Material wie Schloss-Pfosten, mit Ketten-Öse / -haken, ohne Schloss
+| 1
+| 90 - 250
+
+| Profilhalbzylinder mit Schlüsselzwang
+| gleichschließend zur Vereins-Schließanlage, Außenausführung mit Wetterschutz, gefertigt vom Schließanlagen-Hersteller
+| 1
+| 60 - 150
+
+| Absperrkette
+| verzinkt, Stahl, 8-10 mm Gliederstärke, Länge je nach Einfahrtsbreite (4-6 m)
+| 1
+| 50 - 150
+
+| Reflektoren / Warnmarkierung
+| Reflexnieten oder Kunststoff-Reflektoren rot/weiß zum Klemmen über die Kettenglieder
+| ca. 10 Stück
+| 20 - 60
+
+| Fundamente
+| Beton-Fundament mit Bodenhülse zum Aufdübeln oder Einbetonieren
+| 2
+| 100 - 300
+
+| Montage
+| Eigenleistung (0 EUR) oder Beauftragung Fachbetrieb (bis ca. 300 EUR/Einfahrt)
+| 1
+| 0 - 300
+
+| *Summe pro Einfahrt*
+|
+|
+| *{e_manuell_gesamt_lo} - {e_manuell_gesamt_hi}*
+|===
+
+NOTE: Die Spannen ergeben sich aus den Marktpreisen 2026 für Industrie-/Verkehrstechnik-Qualität. Hochwertige Edelstahl-Pfosten oder Hersteller wie Schake, WSS oder Mauer liegen am oberen Ende. Standardpfosten aus Stahl verzinkt am unteren Ende.

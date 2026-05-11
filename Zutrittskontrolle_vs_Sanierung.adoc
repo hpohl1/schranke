@@ -56,9 +56,11 @@ include::optionen/option_d_versenkbare_poller.adoc[leveloffset=+1]
 
 include::optionen/option_e_absperrkette.adoc[leveloffset=+1]
 
-include::optionen/option_f_schiebetor.adoc[leveloffset=+1]
+include::optionen/option_f_absperrkette_elektrisch.adoc[leveloffset=+1]
 
-include::optionen/option_g_absperrpfosten.adoc[leveloffset=+1]
+include::optionen/option_g_schiebetor.adoc[leveloffset=+1]
+
+include::optionen/option_h_absperrpfosten.adoc[leveloffset=+1]
 
 <<<
 

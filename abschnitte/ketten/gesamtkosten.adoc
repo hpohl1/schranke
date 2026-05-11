@@ -1,0 +1,70 @@
+== Gesamtkosten für {einfahrten} Einfahrten
+
+Die Hardware-Kosten skalieren linear mit der Anzahl der Einfahrten. Einmalig fallen Setup-Kosten bei der Schließanlage an (Sicherungskartennachweis, Versand, ggf. Pauschale beim Hersteller).
+
+[cols="3,1,1", options="header"]
+|===
+| Position
+| 1× Einfahrt
+| {einfahrten}× Einfahrten
+
+| Sperrpfosten-Set (2 Pfosten je Einfahrt)
+| {e_pfosten_lo} - {e_pfosten_hi}
+| {e_pfosten_3_lo} - {e_pfosten_3_hi}
+
+| Profilhalbzylinder mit Schlüsselzwang
+| {e_zylinder_lo} - {e_zylinder_hi}
+| {e_zylinder_3_lo} - {e_zylinder_3_hi}
+
+| Absperrkette
+| {e_kette_lo} - {e_kette_hi}
+| {e_kette_3_lo} - {e_kette_3_hi}
+
+| Reflektoren / Warnmarkierung
+| {e_reflektor_lo} - {e_reflektor_hi}
+| {e_reflektor_3_lo} - {e_reflektor_3_hi}
+
+| Fundamente (2 Stück je Einfahrt)
+| {e_fundamente_lo} - {e_fundamente_hi}
+| {e_fundamente_3_lo} - {e_fundamente_3_hi}
+
+| Montage
+| {e_montage_lo} - {e_montage_hi}
+| {e_montage_3_lo} - {e_montage_3_hi}
+
+| Schließanlagen-Setup (einmalig)
+| --
+| {e_schliessanlage_setup_lo} - {e_schliessanlage_setup_hi}
+
+| *Gesamt*
+| *{e_manuell_gesamt_lo} - {e_manuell_gesamt_hi}*
+| *{e_3einf_gesamt_lo} - {e_3einf_gesamt_hi}*
+|===
+
+=== Umlage pro Mitglied
+
+Bei {mitglieder} Vereinsmitgliedern ergibt sich eine *einmalige Umlage von ca. {e_3einf_pro_mitglied} EUR pro Mitglied* (Mittelwert).
+
+=== Sensitivitätsbetrachtung
+
+Wo lassen sich Kosten am ehesten reduzieren?
+
+[cols="2,3", options="header"]
+|===
+| Hebel
+| Effekt
+
+| Eigenmontage statt Fachbetrieb
+| spart bis zu {e_montage_3_hi} EUR (gesamt für {einfahrten} Einfahrten)
+
+| Standard-Stahlpfosten statt Edelstahl
+| spart bis zu ca. 750 EUR
+
+| Vorhandene Beton-Fundamente nutzen (z.B. alte Pfostenstandorte)
+| spart bis zu {e_fundamente_3_hi} EUR
+
+| Kette in Standard-Länge ohne Maßanfertigung
+| spart ca. 50-100 EUR
+|===
+
+Realistisches Budget für eine *solide Mittelweg-Variante mit Eigenmontage*: ca. *2.000 - 3.000 EUR* für alle {einfahrten} Einfahrten.

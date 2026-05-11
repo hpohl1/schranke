@@ -1,0 +1,64 @@
+= Gartenfreunde am Schlagboom e.V. -- Kettenabsperrung an allen Einfahrten
+Arbeitsgruppe Schranken aufstellen
+:revnumber: 1.0
+:revdate: 30.04.2026
+:revremark: Umsetzungsdokument nach AG-Beschluss
+:doctype: article
+:title-page:
+:title-logo-image: image:images/gartenfreunde.jpg[pdfwidth=35%,align=center]
+:toc: left
+:toclevels: 3
+:toc-title: Inhaltsverzeichnis
+:sectnums:
+:icons: font
+:source-highlighter: rouge
+:lang: de
+:imagesdir: .
+
+include::_variablen.adoc[]
+
+[.lead]
+Umsetzungsdokument für die Absperrung aller {einfahrten} Einfahrten zum Vereinsgelände mittels manueller Absperrketten, integriert in die bestehende Vereins-Schließanlage. Mit Stückliste, Gesamtkosten und Bezugsquellen.
+
+== Beschluss der Arbeitsgruppe
+
+Nach Abwägung der Optionen aus der Entscheidungsvorlage "Zutrittskontrolle vs. Sanierung" hat sich die AG "Schranken aufstellen" auf folgende Lösung geeinigt:
+
+* *Manuelle Absperrkette* an *allen {einfahrten} Einfahrten*
+* *Integration in die bestehende Vereins-Schließanlage* -- jedes Mitglied nutzt seinen vorhandenen Vereinsschlüssel (Klohäuschen-Schlüssel)
+* *Schlüsselzwang* (Schlüsselabzugssperre): Schlüssel ist nur abziehbar, wenn die Kette wieder eingehängt und das Schloss verriegelt ist
+
+Begründung:: Günstigste Lösung mit minimalem Schlüsselverwaltungsaufwand. Der Schlüsselzwang verhindert versehentlich offen gelassene Zufahrten -- das einzige relevante Risiko bei manuellen Ketten. Eigenleistung durch Vereinsmitglieder möglich.
+
+<<<
+
+include::abschnitte/ketten/anforderungen.adoc[]
+
+<<<
+
+include::abschnitte/ketten/stueckliste.adoc[]
+
+<<<
+
+include::abschnitte/ketten/gesamtkosten.adoc[]
+
+<<<
+
+include::abschnitte/ketten/montage.adoc[]
+
+<<<
+
+include::abschnitte/ketten/naechste_schritte.adoc[]
+
+<<<
+
+include::abschnitte/ketten/bezugsquellen.adoc[]
+
+<<<
+
+[.small]
+--
+_Alle Preise sind Schätzungen basierend auf Marktrecherche (Stand April 2026). Für verbindliche Preise müssen Angebote bei den genannten Anbietern eingeholt werden._
+
+_Erstellt für die Arbeitsgruppe "Schranken aufstellen" des Kleingartenverein. Verweis auf Entscheidungsvorlage v1.1 "Zutrittskontrolle vs. Sanierung" für Kontext und Alternativbetrachtung._
+--

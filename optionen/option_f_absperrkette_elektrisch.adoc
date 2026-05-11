@@ -1,0 +1,44 @@
+== Option F: Absperrkette (elektrisch)
+
+Elektrisch absenkbare Kette zwischen zwei Pfosten, gesteuert per Funkfernbedienung oder RFID-Transponder. Preiswerte Alternative zur elektrischen Schranke.
+
+[cols="2,1", options="header"]
+|===
+| Position
+| Kosten
+
+| Elektrischer Kettenantrieb inkl. Pfosten
+| {e_antrieb_lo} - {e_antrieb_hi} EUR
+
+| Steuerung + Funkempfänger oder RFID-Leser
+| {e_steuerung_lo} - {e_steuerung_hi} EUR
+
+| Stromanschluss
+| {e_estrom_lo} - {e_estrom_hi} EUR
+
+| Montage
+| {e_emontage_lo} - {e_emontage_hi} EUR
+
+| *Gesamt*
+| *ca. {e_elektrisch_gesamt_lo} - {e_elektrisch_gesamt_hi} EUR*
+|===
+
+Hersteller::
+ELKA, CAME, FAAC
+
+Vorteile::
+* Kein Aussteigen nötig (Fernbedienung/Transponder)
+* Günstiger als elektrische Schranke
+* Wenig Platzbedarf, kein Schrankenbaum
+* Mit RFID-Transpondern kombinierbar
+* Gut geeignet für schmale Zufahrten
+
+Nachteile::
+* Geringere Abschreckungswirkung als Schranke
+* Leichter überwindbar (Kette kann angehoben/überfahren werden)
+* Bei Dunkelheit schlecht sichtbar (Reflektoren/Warnmarkierung nötig)
+* Durchhängende Kette kann Fahrzeuge beschädigen
+* Stromanschluss nötig
+
+Bewertung::
+*Preiswerte Alternative zur Schranke.* Bietet weniger Sicherheit, ist aber deutlich günstiger. Für die Hauptzufahrt möglich, wenn das Budget knapp ist. Für Nebenzufahrten eine gute Lösung.

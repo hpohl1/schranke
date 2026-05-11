@@ -1,0 +1,43 @@
+== Anforderungen
+
+Die Arbeitsgruppe "Schranken aufstellen" hat sich auf folgende Lösung geeinigt: *manuelle Absperrketten an allen {einfahrten} Einfahrten*, integriert in die bestehende Vereins-Schließanlage. Damit ergibt sich folgendes Anforderungsprofil:
+
+[cols="1,3", options="header"]
+|===
+| Anforderung
+| Beschreibung
+
+| Einheitlicher Schlüssel
+| Jedes der {mitglieder} Vereinsmitglieder nutzt seinen *vorhandenen Vereinsschlüssel* (Klohäuschen-Schlüssel). Es werden keine zusätzlichen Schlüssel ausgegeben oder verwaltet.
+
+| Schließanlagen-Integration
+| Der Profilhalbzylinder wird vom Schließanlagen-Hersteller des Vereins gefertigt -- *gleichschließend* zur bestehenden Anlage. Voraussetzung: gültige Sicherungskarte.
+
+| Schlüsselzwang
+| Der Schlüssel kann *nur dann abgezogen werden, wenn die Kette wieder eingehängt und das Schloss verriegelt ist*. Diese Funktion verhindert versehentlich offen gelassene Zufahrten.
+
+| Witterungsfest
+| Alle Komponenten verzinkt oder Edelstahl. Profilhalbzylinder mit Wetterschutzkappe oder als Außenausführung.
+
+| Sichtbarkeit
+| Kette mit Reflektoren / Warnmarkierung (rot-weiß), Pfosten in auffälliger Farbgebung oder mit Reflektor-Streifen.
+
+| Eigenmontage möglich
+| Aufbau soll durch Vereinsmitglieder möglich sein, um Kosten zu sparen. Bei Bedarf kann ein Fachbetrieb beauftragt werden.
+
+| Erweiterbar
+| System soll später ggf. um eine elektrische Lösung an der Hauptzufahrt ergänzt werden können (Pfosten bleiben, nur Antrieb wird ergänzt).
+|===
+
+=== Was bedeutet "Schlüsselzwang" technisch?
+
+Der Begriff "Schlüsselzwang" (auch "Schließzwang" oder "Schlüsselabzugssperre") bezeichnet eine Funktion des Schließzylinders, bei der der Schlüssel *nur in einer bestimmten Schließstellung* abgezogen werden kann -- typischerweise in der verriegelten Position.
+
+Beim Pfostenschloss bedeutet das:
+
+. Kette eingehängt, Schloss verriegelt → Schlüssel abziehbar
+. Schloss aufgesperrt, Kette ausgehängt → Schlüssel *steckt fest*
+
+So bleibt der Schlüssel beim Mitglied "gefangen", solange die Kette ausgehängt ist. Erst nach dem Wiedereinhängen und Verriegeln kann er den Schlüssel mitnehmen. Die Zufahrt ist dadurch *immer* abgesperrt, sobald niemand sie aktiv passiert.
+
+Diese Funktion ist eine Standard-Option der gängigen Schließanlagen-Hersteller (ABUS, BKS, DOM, CES, EVVA, WILKA u.a.) und muss bei der Bestellung explizit angegeben werden.

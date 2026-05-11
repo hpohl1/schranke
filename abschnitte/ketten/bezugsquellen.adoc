@@ -1,0 +1,152 @@
+[appendix]
+== Bezugsquellen und Anbieter
+
+Die folgenden Anbieter wurden im Rahmen der Marktrecherche (April 2026) identifiziert. Es handelt sich um eine Auswahl, keine abschließende Liste. Vor verbindlicher Bestellung sollten *mindestens drei Angebote* eingeholt werden.
+
+=== Sperrpfosten und Kettenpfosten
+
+[cols="2,2,1,2", options="header"]
+|===
+| Anbieter
+| Produkt / Hinweis
+| Preis-Indikation
+| Quelle
+
+| *Schake GmbH* (Hagen)
+| Sperrkettenpfosten mit abschließbarer Kettenöse, Vierkant 70x70 mm, Höhe 900 mm, Stahl verzinkt, mit Profilzylinderschloss inkl. 3 Schlüsseln. *Standard-Profilzylinder enthalten -- für Schließanlagen-Integration muss Halbzylinder ausgetauscht werden.*
+| ab ca. 113 EUR netto / 135 EUR brutto pro Pfosten
+| https://www.schake.com[schake.com] +
+https://www.strassenausstatter.de/produkt/marken/schake/[strassenausstatter.de]
+
+| *Schake* (über Bauhaus)
+| Sperrpfosten mit Profilzylinderschloss, Stahl, verschiedene Ausführungen (Aufdübeln / Einbetonieren), Höhen 900-1.400 mm
+| ab ca. 80-200 EUR
+| https://www.bauhaus.info/absperrpfosten/schake-sperrpfosten/[bauhaus.info]
+
+| *Rammschutzshop* (ROBUSTO)
+| ROBUSTO Kettenpfosten, Stahl Ø 60 mm, rot/weiß, mit Dreikant- oder Profilzylinderschloss. 2er-Set: ca. 234-250 EUR
+| 55-130 EUR pro Pfosten
+| https://www.rammschutzshop.de/sperrpfosten.html[rammschutzshop.de]
+
+| *TK Absperrtechnik*
+| Kettenpfosten verschiedenster Hersteller, Industriequalität
+| 50-300 EUR
+| https://www.tk-absperrtechnik.de/Absperrpfosten/[tk-absperrtechnik.de]
+
+| *Verkehrsschildkaufen*
+| Absperrpfosten / Kettenpfosten
+| ab ca. 60 EUR
+| https://www.verkehrsschildkaufen.de/c/1040/absperrpfosten/kettenpfosten/[verkehrsschildkaufen.de]
+
+| *Kommondo*
+| Schake-Vertrieb, Pfosten + Reflektornieten
+| Preise auf Anfrage
+| https://www.kommondo.de[kommondo.de]
+|===
+
+=== Profilhalbzylinder (Schließanlagen-Hersteller)
+
+Für die Integration in eine *bestehende Vereins-Schließanlage* muss der Halbzylinder beim *Hersteller der vorhandenen Anlage* (oder einem autorisierten Fachhändler) bestellt werden -- mit Sicherungskartennachweis.
+
+[cols="2,3,1", options="header"]
+|===
+| Hersteller
+| Hinweis
+| Quelle
+
+| *ABUS*
+| Verbreiteter deutscher Hersteller, breites Sortiment, Schlüsselzwang als Standardoption
+| https://www.abus.com[abus.com]
+
+| *BKS GmbH* (Solingen)
+| Traditioneller deutscher Schließanlagen-Hersteller, Modelle Helius, Belvius, Janus, Nuvius. Über 100 Jahre Erfahrung.
+| https://www.bks.de[bks.de]
+
+| *DOM Sicherheitstechnik*
+| Bekannter deutscher Hersteller, breites Sortiment Schließanlagen
+| https://www.dom-group.eu[dom-group.eu]
+
+| *CES* (C. Ed. Schulte, Velbert)
+| Mechanische und elektronische Schließanlagen, Modelle CES RHM u.a.
+| https://www.ces.eu[ces.eu]
+
+| *EVVA*
+| Österreichischer Spezialist, hochwertige Schließanlagen
+| https://www.evva.com[evva.com]
+
+| *WILKA*
+| System 1400 u.a., mit Sicherungskarte
+| https://www.wilka.de[wilka.de]
+
+| *KESO* / *KABA* (dormakaba)
+| Schweizer/deutscher Anbieter
+| https://www.dormakaba.com[dormakaba.com]
+
+| *IKON / ASSA ABLOY*
+| Markenhersteller, Wohnungswirtschaft und Gewerbe
+| https://www.assaabloy.com/de[assaabloy.com]
+|===
+
+==== Online-Konfiguratoren / Fachhändler
+
+Falls der Hersteller der bestehenden Anlage nicht direkt bestellt, gibt es Fachhändler mit Online-Konfiguratoren:
+
+* https://www.schliessanlage.de[schliessanlage.de] -- ABUS, DOM, EVVA, IKON, KABA, KESO, WILKA
+* https://schliessanlagen-direkt.de[schliessanlagen-direkt.de] -- Konfigurator für Gleichschließungen
+* https://www.graefe24.de/schliessanlage/[graefe24.de] -- Schließanlagen mit Markenqualität, eigener Konfigurator
+* https://www.expert-security.de/schliessanlagen.html[expert-security.de] -- ABUS, CES, Wilka
+* https://schluessel.discount[schluessel.discount] -- CES, Schließsysteme
+
+=== Absperrketten und Reflektoren
+
+[cols="2,2,1,2", options="header"]
+|===
+| Anbieter
+| Produkt
+| Preis-Indikation
+| Quelle
+
+| *Absperrshop*
+| Stahl- und Kunststoffketten rot/weiß und gelb/schwarz
+| ab ca. 30 EUR (5 m)
+| https://www.absperrshop.de/baustelle/absperrketten.html[absperrshop.de]
+
+| *Kroschke SIGN*
+| Absperrketten, 1-Tag-Lieferzeit
+| 30-150 EUR
+| https://www.kroschke.com/absperrketten--n-05.07.html[kroschke.com]
+
+| *Schilder-Versand*
+| Absperrketten Kunststoff & Metall
+| 25-120 EUR
+| https://www.schilder-versand.com/absperrketten[schilder-versand.com]
+
+| *Schäfer Shop*
+| Absperrkette Stahl rot/weiß, 10 m, Ø 8 mm
+| ca. 94 EUR (10 m)
+| https://www.schaefer-shop.com[schaefer-shop.com]
+
+| *STEIN HGS*
+| Stahl- und Kunststoffketten
+| 30-100 EUR
+| https://www.stein-hgs.de/sortiment/absperrtechnik/absperrketten[stein-hgs.de]
+
+| *Schilder-Shop Roscher*
+| Stahlkette rot/weiß, 8 mm Gliederstärke
+| Preise auf Anfrage
+| https://www.schilder-shop-roscher.de[schilder-shop-roscher.de]
+|===
+
+=== Lokale Bezugsquellen Hamburg
+
+Für Beratung und Sicht-Begutachtung sind lokale Anbieter empfehlenswert:
+
+* *Schlüsseldienste mit Schließanlagen-Vertrieb in Hamburg* -- Suche über lokale Branchenverzeichnisse
+* *LGH Landesbund der Gartenfreunde Hamburg*: Tel. 040/500 56 40, info@gartenfreunde-hh.de -- ggf. Empfehlung von Vereinen mit ähnlicher Lösung
+* *Metallbau-Betriebe in Hamburg*: für maßgefertigte Pfosten, Kette einkürzen, Sondermontagen
+
+=== Anmerkungen zur Anbieterauswahl
+
+* *Sperrpfosten*: Schake gilt als Quasi-Standard im deutschen Markt; Industrie-Qualität und langfristige Ersatzteilverfügbarkeit. Bei Bestellung ohne integrierten Schließanlagen-Zylinder ggf. *Profilhalbzylinder-Aufnahme ohne Zylinder* mitbestellen.
+* *Profilhalbzylinder*: Muss zwingend zur bestehenden Vereins-Schließanlage passen. *Sicherungskarte parat halten.* Bestellung dauert 2-4 Wochen.
+* *Schlüsselzwang*: ist eine *Funktion* (nicht ein Bauteil). Muss bei der Bestellung des Zylinders explizit als Option angegeben werden ("Schlüsselzwang", "Schlüsselabzugssperre", "Schließzwang" -- alle Begriffe bezeichnen dasselbe).
